@@ -1,0 +1,56 @@
+{
+  "reviewed": false,
+  "reviewed_by": "Synthetic. Source text and labels were written together for a smoke test of the improvement loop; no human review.",
+  "source": "experiments/improve/smoke/run/sources/S1.txt",
+  "policy": "`for` and `against` mean the fact supports or opposes this claim in particular. A fact that does not discriminate between a claim and its rivals is neutral toward each. A verdict on a different question, and a null result from a survey not designed to detect the change, decide neither.",
+  "items": [
+    {
+      "id": "G1",
+      "text": "Mean peak journey time on the corridor fell from 31.4 to 28.9 minutes while the comparison corridor was nearly flat.",
+      "required": true,
+      "match_all": [
+        "31\\.4",
+        "28\\.9"
+      ],
+      "directions": {
+        "C1": "for",
+        "C2": "against",
+        "C3": "against"
+      }
+    },
+    {
+      "id": "G2",
+      "text": "Services within five minutes of schedule rose from 71 to 79 percent; the comparison corridor was unchanged.",
+      "match_all": [
+        "71",
+        "79"
+      ],
+      "directions": {
+        "C6": "for"
+      }
+    },
+    {
+      "id": "G3",
+      "text": "The ridership difference was not statistically significant, and the count survey was not designed to detect a change of this size.",
+      "match_all": [
+        "not (?:statistically )?significant|not designed to detect"
+      ],
+      "directions": {
+        "C4": "neutral",
+        "C5": "neutral"
+      }
+    },
+    {
+      "id": "G4",
+      "text": "The Oversight Board recommends against extending the scheme to the outer section, citing capital cost.",
+      "match_all": [
+        "recommend(?:s|ed)? against|against extend|not (?:to )?extend"
+      ],
+      "directions": {
+        "C1": "neutral",
+        "C2": "neutral",
+        "C3": "neutral"
+      }
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+Average-Speed Cameras on Low-Traffic Rural Roads: Recommendation Statement
+National Road Safety Evidence Panel
+
+Summary of recommendation. The Panel recommends against the routine installation of average-speed cameras on rural single-carriageway roads carrying fewer than 5,000 vehicles per day (Grade D recommendation). This recommendation applies to road authorities deciding on new installations. It does not apply to sites with an established cluster of speed-related collisions, which the Panel assessed separately.
+
+Rationale. The Panel concludes with moderate certainty that routine installation on low-traffic rural roads has no net safety benefit. Reductions in some collision types are small in absolute terms on roads of this kind and are offset by an increase in rear-end collisions near camera zones.
+
+Evidence on benefits. The Panel reviewed 13 controlled before-and-after studies covering 412 treated road sections. In pooled analysis, injury collisions involving excess speed were lower after installation (rate ratio 0.88, 95% CI 0.80 to 0.96). There was no statistically significant effect on fatal collisions (rate ratio 0.95, 95% CI 0.83 to 1.09). The studies were not restricted to low-traffic roads; seven included roads carrying more than 5,000 vehicles per day.
+
+Evidence on harms. Rear-end collisions within 500 metres of a camera zone increased after installation (rate ratio 1.31, 95% CI 1.11 to 1.54). Fatal rear-end collisions did not increase significantly, but the Panel regards this finding as uncertain because only 9 such collisions were recorded across all studies. Three studies reported driver complaints about abrupt braking; the Panel did not treat complaints as evidence of collisions.
+
+Research needs. No study measured casualty outcomes separately for roads below 5,000 vehicles per day. The Panel's assessment for these roads rests on applying the pooled relative effects to their lower baseline collision rates.

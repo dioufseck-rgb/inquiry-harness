@@ -1,0 +1,22 @@
+{
+  "id": "smoke-harbour-road",
+  "move": "appraise",
+  "scorer": "appraise_directions",
+  "split": "tune",
+  "run": "experiments/improve/smoke/run",
+  "source": "S1",
+  "gold": "experiments/improve/smoke/gold.json",
+  "banned_terms": [
+    "bus",
+    "journey",
+    "corridor",
+    "ridership",
+    "punctuality",
+    "boarding",
+    "harbour",
+    "transport authority",
+    "lane",
+    "traffic"
+  ],
+  "notes": "Synthetic smoke test: a fictional evaluation report with labels written alongside it. It exercises the loop end to end against a live model for a few cents. It is not evidence about any real question and is kept out of experiments/improve/tasks so that it is never mixed with reviewed tasks."
+}

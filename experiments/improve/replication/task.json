@@ -1,0 +1,22 @@
+{
+  "id": "replication-speed-cameras",
+  "move": "appraise",
+  "scorer": "appraise_directions",
+  "split": "tune",
+  "run": "experiments/improve/replication/run",
+  "source": "S1",
+  "gold": "experiments/improve/replication/gold.json",
+  "banned_terms": [
+    "camera",
+    "collision",
+    "rural",
+    "vehicle",
+    "carriageway",
+    "casualt*",
+    "rear-end",
+    "speed*",
+    "installation",
+    "road"
+  ],
+  "notes": "Synthetic replication of the E5 structure in road safety: a graded recommendation against, a no-net-benefit assessment, a pooled benefit, a pooled null, a pooled harm and a null on sparse data, set against rival claims on the same question. It tests whether a model that gives verdicts and null results a direction on the E5 source does so on another source. Fictional body, fictional figures, labels unreviewed."
+}

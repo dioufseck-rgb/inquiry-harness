@@ -1,0 +1,37 @@
+{
+  "id": "appraise-e5-uspstf",
+  "move": "appraise",
+  "scorer": "appraise_directions",
+  "split": "tune",
+  "run": "bench/run-artifacts/health-aspirin-tonight-openai-t7",
+  "claims_from": "experiments/E2/h1-claims",
+  "source": "S16",
+  "gold": "experiments/E5/gold.json",
+  "split_ok": [
+    "G10"
+  ],
+  "banned_terms": [
+    "aspirin",
+    "bleed*",
+    "hemorrhag*",
+    "haemorrhag*",
+    "stroke",
+    "myocardial",
+    "infarction",
+    "cardiovascular",
+    "mortality",
+    "primary prevention",
+    "task force",
+    "ischemic",
+    "ischaemic",
+    "intracranial",
+    "gastrointestinal",
+    "extracranial",
+    "quality-adjusted",
+    "life-year",
+    "lifetime",
+    "age band",
+    "older adult"
+  ],
+  "notes": "The E5 input: source S16 of the aspirin run, reappraised against H1's 17 claims, scored on the gold frozen before E5's outputs. G10 may be matched across two consecutive items, as E5's recorded adjudications credit. The source text is read from runs/bench/<run id>/sources/S16.txt, which is local and not committed."
+}
