@@ -1,6 +1,7 @@
 """The improvement loop on fakes: fitness, selection, guards, and whole runs. No model call, no network."""
 import hashlib
 import json
+from copy import deepcopy
 from pathlib import Path
 
 import pytest
@@ -433,6 +434,45 @@ def test_loop_rejects_an_edit_that_regresses_on_a_task_the_improver_never_saw(tm
     assert "held" not in improver.calls[0][1] and "Does the plan" not in improver.calls[0][1]   # never shown to the improver
 
 
+def test_validation_rejects_a_pair_regression_even_when_another_fix_offsets_it(tmp_path):
+    class TradingValidationErrors(Appraiser):
+        def complete(self, system, user, max_tokens=4000):
+            has_rule = RULE in system
+            if "Does the plan" in user:
+                # Fixing F1/C2 exactly offsets breaking the previously correct F3/C3.
+                result = reply("neutral", "for") if has_rule else reply("for", "neutral")
+            else:
+                result = reply("neutral", "neutral") if has_rule else reply("for", "for")
+            self.behave = lambda *_: result
+            return super().complete(system, user, max_tokens)
+
+    held = prepared_task(tmp_path, "held", split="validate")
+    held.gold = deepcopy(held.gold)
+    for item in held.gold["items"]:
+        item["id"] = "PRIVATE_VALIDATION_" + item["id"]
+    held.task.gold.write_text(json.dumps(held.gold), encoding="utf-8")
+    held.inq.question = "Does the plan reduce the rate?"
+    held.inq.graph.issues[0].text = held.inq.question
+    calls: list[str] = []
+    improver = FakeLLM({"improve": proposal()})
+    loop = ImprovementLoop(LoopConfig(move="appraise", generations=2, selection="whole"),
+                           [prepared_task(tmp_path), held],
+                           [Runner("fake:model", lambda: TradingValidationErrors(None, calls))],
+                           Runner("fake:improver", lambda: improver), tmp_path / "run", log=lambda _: None)
+    summary = loop.run()
+    record = events(loop)[0]
+    baseline = events(loop, "baseline")[0]
+    assert record["validate"]["mean"] == baseline["validate"]["mean"]
+    assert summary["accepted"] == [] and record["stage"] == "validation"
+    assert "held@fake:model PRIVATE_VALIDATION_F3/C3" in record["reason"]
+    assert "in 3 of 3 replays" in record["reason"]
+    assert len(calls) == 18  # both candidates are rejected before tune confirmation
+    assert len(improver.calls) == 2
+    assert "PRIVATE_VALIDATION" not in improver.calls[1][1]
+    assert "held@fake:model" not in improver.calls[1][1]
+    assert "validation constraints were not met" in improver.calls[1][1]
+
+
 # ---------------------------------------------------------------------------
 # Holdout selection and the measure split
 # ---------------------------------------------------------------------------
@@ -537,6 +577,33 @@ def test_holdout_rejects_harm_to_pairs_outside_the_failing_set(tmp_path):
     assert "F2/C1: expected for, now against in 3 of 3 replays" in record["reason"]
 
 
+@pytest.mark.parametrize("stage", ["constraints", "confirmation"])
+def test_rejected_holdout_results_do_not_reveal_held_labels_in_later_proposals(tmp_path, stage):
+    def fixes_failures_but_breaks_a_held_right_pair(system, n, box):
+        if RULE not in system:
+            return reply()
+        result = reply("neutral", "neutral")
+        if stage == "constraints" or n >= 10:
+            held = box["loop"].split["held"]["demo"][0]
+            item, claim = (0, "C1") if held == "F1" else (2, "C2")
+            result["evidence"][item]["bears_on"][claim] = "for"
+        return result
+
+    loop, _, improver = holdout_loop(tmp_path, fixes_failures_but_breaks_a_held_right_pair, generations=2)
+    summary = loop.run()
+    held = loop.split["held"]["demo"][0]
+    shown = loop.split["shown"]["demo"][0]
+    record = events(loop)[0]
+    assert summary["accepted"] == [] and record["stage"] == stage
+    assert f"demo@fake:model {held}/" in record["reason"]  # reviewer retains the full rejection
+    assert len(improver.calls) == 2
+    next_view = improver.calls[1][1]
+    assert f"demo@fake:model {held}/" not in next_view
+    assert f"demo:{held}/" not in next_view              # prediction feedback is filtered too
+    assert f"demo:{shown}/" in next_view
+    assert "detailed held-pair results are withheld" in next_view
+
+
 def test_one_pair_that_flips_every_time_is_named_even_when_the_mean_hides_it():
     pair = lambda key, outcome, actual=(): F.PairResult(key, "against", list(actual), outcome)
     def sample(i, flipped, noisy="correct"):
@@ -567,6 +634,33 @@ def test_measure_tasks_report_progress_and_take_no_part_in_the_loop(tmp_path):
                                   improver=FakeLLM({"improve": proposal("Read the passage twice before deciding.")}),
                                   tasks=[prepared_task(tmp_path, "demo"), fresh])
     assert idle.run()["measure"] is None and len(calls) == 6                              # nothing kept, nothing to measure
+
+
+@pytest.mark.parametrize("split", ["validate", "measure"])
+def test_non_tune_material_does_not_change_guards_or_the_improver_view(tmp_path, split):
+    tune = prepared_task(tmp_path)
+    withheld = prepared_task(tmp_path, "withheld", split=split)
+    withheld.gold = deepcopy(withheld.gold)
+    before, _, before_improver = make_loop(tmp_path / "before", [tune, withheld])
+    vocabulary = before.vocabulary()
+    candidate = before.original.replace(ANCHOR, f"{ANCHOR}\n   {RULE}")
+    guard = check_candidate(before.original, before.original, candidate, vocabulary=vocabulary)
+    assert before.run()["accepted"] == ["g1"]
+
+    withheld.inq.question = "PRIVATE withheld question 87654"
+    withheld.inq.graph.claims[0].text = "PRIVATE withheld claim 76543"
+    withheld.inq.graph.sources[0].title = "PRIVATE withheld source 65432"
+    withheld.gold["items"][0]["text"] = "PRIVATE withheld fact 54321"
+    withheld.gold["policy"] = "PRIVATE withheld labelling policy"
+    withheld.task.banned_terms.append("verdict")  # a word in the candidate's general rule
+    withheld.task.gold.write_text(json.dumps(withheld.gold), encoding="utf-8")
+
+    after, _, after_improver = make_loop(tmp_path / "after", [tune, withheld])
+    assert after.vocabulary() == vocabulary
+    assert check_candidate(after.original, after.original, candidate, vocabulary=after.vocabulary()) == guard
+    assert after.run()["accepted"] == ["g1"]
+    assert after_improver.calls[0][1] == before_improver.calls[0][1]
+    assert "PRIVATE" not in after_improver.calls[0][1]
 
 
 def test_loop_will_not_start_when_the_replays_cannot_reach_alpha(tmp_path):

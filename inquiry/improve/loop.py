@@ -300,8 +300,9 @@ class ImprovementLoop:
         curriculum = Path(moves.__file__).parent / "CURRICULUM.md"
         if curriculum.exists():
             library.append(curriculum.read_text(encoding="utf-8"))
-        material = [text for t in self.tasks.values() for text in t.material()]
-        banned = [term for t in self.tasks.values() for term in t.task.banned_terms]
+        # A held-out task must not influence which proposals the guard accepts.
+        material = [text for t in self.tune for text in t.material()]
+        banned = [term for t in self.tune for term in t.task.banned_terms]
         return leak_vocabulary(material, library, banned)
 
     # -- evaluation --------------------------------------------------------------
@@ -400,6 +401,38 @@ class ImprovementLoop:
 
     def _mean(self, scores: list[F.SampleScore]) -> float:
         return mean(mean(v) for v in F.objectives(scores, self.config.pricing).values())
+
+    def _history_entry(self, record: dict[str, Any]) -> dict[str, Any]:
+        """Feedback for the improver, excluding labels kept for selection only.
+
+        The archive retains the complete record. Detailed rejection reasons
+        can name validation or held facts and their expected stances, so they
+        must not become training examples in the next proposal's context.
+        """
+        reason = record["reason"]
+        stage = record.get("stage")
+        if stage == "validation":
+            reason = "validation constraints were not met; detailed labels are withheld"
+        elif self.config.selection == "holdout" and stage in ("constraints", "confirmation"):
+            reason = f"{stage} requirements were not met; detailed held-pair results are withheld"
+
+        prediction = record.get("prediction")
+        if prediction:
+            tune_ids = {t.task.id for t in self.tune}
+            hidden = self._hidden() or {}
+
+            def visible(key: str) -> bool:
+                task, separator, pair = key.partition(":")
+                return bool(separator) and task in tune_ids and F.fact_of(pair) not in hidden.get(task, set())
+
+            prediction = {name: [key for key in prediction[name] if visible(key)]
+                          for name in ("predicted", "unknown_keys", "improved", "worsened")}
+            known = len(prediction["predicted"]) - len(prediction["unknown_keys"])
+            prediction["hit_rate"] = len(prediction["improved"]) / known if known else None
+
+        return {"id": record.get("id"), "principle": (record.get("proposal") or {}).get("principle", ""),
+                "diff": record.get("diff", ""), "decision": record["decision"], "reason": reason,
+                "prediction": prediction}
 
     # -- proposal ----------------------------------------------------------------
 
@@ -502,6 +535,10 @@ class ImprovementLoop:
             record["validate"] = F.summarize(validation, pricing)
             failed = F.constraint_failures(parent["validate"], validation, pricing, cfg.limits, cfg.samples)
             if not failed:
+                broken = F.new_recurring_failures(parent["validate"], validation)
+                if broken:
+                    failed.append("pairs that were right are now wrong: " + "; ".join(broken))
+            if not failed:
                 drop, p = F.harm(F.objectives(parent["validate"], pricing), F.objectives(validation, pricing))
                 record["validate"]["drop"], record["validate"]["p_harm"] = drop, p
                 if F.is_harm(drop, p, cfg.validation_tolerance, cfg.limits):
@@ -594,9 +631,7 @@ class ImprovementLoop:
             halt = record.pop("stop", None)
             record["spent_usd"] = round(self.spent, 6)
             self.archive.append("candidate", record)
-            history.append({"id": record.get("id"), "principle": (record.get("proposal") or {}).get("principle", ""),
-                            "diff": record.get("diff", ""), "decision": record["decision"], "reason": record["reason"],
-                            "prediction": record.get("prediction")})
+            history.append(self._history_entry(record))
             self.log(f"improve {record.get('id')}: {record['decision']} at {record['stage']} ({record['reason']})")
             if nxt:
                 parent = nxt

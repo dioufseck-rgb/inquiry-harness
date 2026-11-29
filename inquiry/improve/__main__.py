@@ -112,7 +112,8 @@ def run(args, parser) -> int:
     loop = ImprovementLoop(_config(args), prepared, runners, improver, args.out, budget=budget)
     summary = loop.run()
     print(json.dumps(summary, indent=2))
-    return 0 if summary["frozen_ok"] and summary["archive_ok"] else 1
+    completed = summary["stop_reason"] in {"generations", "no_failures", "waiting_for_evidence", "budget"}
+    return 0 if completed and summary["frozen_ok"] and summary["archive_ok"] else 1
 
 
 def verify(args, parser) -> int:

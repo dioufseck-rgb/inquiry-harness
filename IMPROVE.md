@@ -93,8 +93,10 @@ task uses it yet, because no gold verdicts exist.
 ## 4. Selection and constraints
 
 **Selection.** Scores are grouped into cells, one per task and provider. The
-loop runs an exact one-sided permutation test, with labels permuted inside
-each cell, on the mean gain across cells. With three replays a side and one
+loop runs a one-sided permutation test, with labels permuted inside each
+cell, on the mean gain across cells. Small comparisons enumerate all label
+allocations exactly; larger comparisons use seeded Monte Carlo draws without
+materialising the exhaustive permutation tables. With three replays a side and one
 cell, p = 0.05 is reached only when every candidate replay beats every parent
 replay. Two providers give two cells and a smallest possible p of 1/400. The
 loop refuses to start when the chosen replays cannot reach the chosen alpha.
@@ -147,6 +149,11 @@ The loop writes only under its run directory. It never writes to
   length;
 - adds a banned term from the task spec, or a number or acronym taken from
   the tuning material (gold, claims, question, source titles).
+
+Guard vocabulary comes only from tune tasks. Validate and measure labels do
+not contribute forbidden terms or warnings. Detailed rejection reasons remain
+in the archive; feedback to the improver withholds validation labels and the
+identities and stances of held tune pairs.
 
 The last guard enforces domain independence. A skill must hold on an
 unrelated source in another field, so an edit that restates the answers is a
@@ -367,6 +374,20 @@ calibrated to this harness; the note in that folder lists its assumptions.
 
 ## 10. Running it
 
+From a fresh checkout, the bundled synthetic tasks include their source text
+and can be checked without credentials or model calls:
+
+```powershell
+python -m inquiry.improve check --tasks experiments/improve/replication/task.json --move appraise `
+  --provider anthropic:claude-sonnet-5-5
+```
+
+The E5 commands below require the original local `S16.txt`, which is not
+committed. Restore it under
+`runs/bench/health-aspirin-tonight-openai-t7/sources/S16.txt`, or set the
+task JSON's `source_root` to a directory containing `S16.txt`. The synthetic
+tasks can be used while that source is unavailable.
+
 ```powershell
 python -m inquiry.improve check --tasks experiments/improve/tasks --move appraise `
   --provider openai:gpt-6.1-sol --provider anthropic:claude-sonnet-5-5
@@ -384,6 +405,11 @@ python -m inquiry.improve run --tasks experiments/improve/smoke/task.json --move
 
 `--selection whole` selects on the mean of all pairs instead of the held
 failing pairs. `--seed` changes the draw of the split.
+
+`run` returns a nonzero exit status if the baseline or improver fails, if the
+held comparison has too few replays, or if an integrity check fails. Exhausting
+the configured budget is a recorded, bounded stop; inspect `stop_reason` and
+the accepted edits in `summary.json` before interpreting the result.
 
 A gold label is one stance or a list of stances the reviewer accepts, for
 example `["neutral", "against"]`. A gold file that says `"reviewed": false`

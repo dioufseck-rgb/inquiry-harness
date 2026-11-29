@@ -49,6 +49,11 @@ class Task:
     unstated_neutral: bool = True    # an extracted fact given no stance toward a claim counts as neutral toward it
     spec_path: Optional[Path] = None
 
+    def __post_init__(self) -> None:
+        # IDs become directory names and are embedded in task:pair and task@runner keys.
+        if not isinstance(self.id, str) or not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9._-]*", self.id):
+            raise ValueError("task id must start with a letter or number and contain only letters, numbers, '.', '_' or '-'")
+
 
 @dataclass
 class Prepared:

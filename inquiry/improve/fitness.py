@@ -272,17 +272,31 @@ def compare(parent: dict[str, list[float]], candidate: dict[str, list[float]], *
     per_cell = {c: {"parent": mean(parent[c]), "candidate": mean(candidate[c]),
                     "gain": mean(candidate[c]) - mean(parent[c])} for c in cells}
     observed = mean(v["gain"] for v in per_cell.values())
-    tables = [_splits(parent[c] + candidate[c], len(candidate[c])) for c in cells]
     labellings = 1
-    for t in tables:
-        labellings *= len(t)
+    for c in cells:
+        labellings *= comb(len(parent[c]) + len(candidate[c]), len(candidate[c]))
     eps = 1e-12
     if labellings <= max_exact:
+        tables = [_splits(parent[c] + candidate[c], len(candidate[c])) for c in cells]
         hits = sum(mean(combo) >= observed - eps for combo in product(*tables))
         p, exact = hits / labellings, True
     else:
         rng = random.Random(seed)
-        hits = sum(mean(rng.choice(t) for t in tables) >= observed - eps for _ in range(draws))
+        # Sample labels directly: even one cell can have too many allocations
+        # to materialize. Sampling positions preserves the observed group sizes
+        # and gives every within-cell labelling equal probability, including
+        # when several replay scores have the same value.
+        pools = [(parent[c] + candidate[c], len(candidate[c]), len(parent[c])) for c in cells]
+        totals = [sum(pool) for pool, _, _ in pools]
+
+        def draw_gain():
+            gains = []
+            for (pool, n_candidate, n_parent), total in zip(pools, totals):
+                selected = sum(pool[i] for i in rng.sample(range(len(pool)), n_candidate))
+                gains.append(selected / n_candidate - (total - selected) / n_parent)
+            return mean(gains)
+
+        hits = sum(draw_gain() >= observed - eps for _ in range(draws))
         p, exact = (hits + 1) / (draws + 1), False
     return Comparison(gain=observed, p_value=p, min_p=1 / labellings, exact=exact, cells=per_cell)
 
