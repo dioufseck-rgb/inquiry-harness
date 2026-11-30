@@ -1,0 +1,417 @@
+{
+  "id": "battery-v1-workplace",
+  "question": "During the six-week Vellum trial, did bundled task notifications provide a net labour-time benefit per completed order compared with immediate notifications, and which components bear on that balance?",
+  "created_at": "2026-11-29T12:00:00Z",
+  "phase": "inquiring",
+  "round": 0,
+  "framing": {
+    "restatement": "During the six-week Vellum trial, did bundled task notifications provide a net labour-time benefit per completed order compared with immediate notifications, and which components bear on that balance?",
+    "question_type": "evaluative",
+    "scope_in": [
+      "Vellum packing cooperative; six-week comparison; bundled versus immediate task notifications.",
+      "Overall labour-time balance and its interruption-recovery, handoff-correction, and after-hours logging components.",
+      "Material waste as a separately measured outcome."
+    ],
+    "scope_out": [
+      "Claims about real organisations or real-world effects."
+    ],
+    "presuppositions": [],
+    "answerhood": "Assess the overall labour-time balance and the direction of each measured component, separating material waste from labour time.",
+    "standard_override": null
+  },
+  "graph": {
+    "issues": [
+      {
+        "id": "Q1",
+        "text": "During the six-week Vellum trial, did bundled task notifications provide a net labour-time benefit per completed order compared with immediate notifications, and which components bear on that balance?",
+        "answerhood": "State the direction of the specified comparison, retaining its population, outcome, period, and denominator or operating conditions.",
+        "question_type": "evaluative",
+        "parent_id": null,
+        "depends_on": [],
+        "status": "open",
+        "presuppositions": [],
+        "search_topic": "",
+        "scope": {
+          "population": "completed orders at Vellum packing cooperative",
+          "comparison": "bundled versus immediate task notifications",
+          "outcome": "overall labour time per completed order",
+          "period": "six-week trial",
+          "relation": "unknown",
+          "magnitude": null,
+          "narrower_than": [],
+          "parent_scope": {}
+        }
+      },
+      {
+        "id": "Q2",
+        "text": "Did bundling reduce interruption-recovery labour per completed order?",
+        "answerhood": "State the direction of the specified comparison, retaining its population, outcome, period, and denominator or operating conditions.",
+        "question_type": "empirical",
+        "parent_id": "Q1",
+        "depends_on": [],
+        "status": "open",
+        "presuppositions": [],
+        "search_topic": "",
+        "scope": {
+          "population": "completed orders at Vellum packing cooperative",
+          "comparison": "bundled versus immediate task notifications",
+          "outcome": "interruption-recovery labour minutes per completed order",
+          "period": "six-week trial",
+          "relation": "unknown",
+          "magnitude": null,
+          "narrower_than": [],
+          "parent_scope": {}
+        }
+      },
+      {
+        "id": "Q3",
+        "text": "Did bundling increase handoff-correction labour per completed order?",
+        "answerhood": "State the direction of the specified comparison, retaining its population, outcome, period, and denominator or operating conditions.",
+        "question_type": "empirical",
+        "parent_id": "Q1",
+        "depends_on": [],
+        "status": "open",
+        "presuppositions": [],
+        "search_topic": "",
+        "scope": {
+          "population": "completed orders at Vellum packing cooperative",
+          "comparison": "bundled versus immediate task notifications",
+          "outcome": "handoff-correction labour minutes per completed order",
+          "period": "six-week trial",
+          "relation": "unknown",
+          "magnitude": null,
+          "narrower_than": [],
+          "parent_scope": {}
+        }
+      },
+      {
+        "id": "Q4",
+        "text": "Did bundling reduce after-hours logging labour per completed order?",
+        "answerhood": "State the direction of the specified comparison, retaining its population, outcome, period, and denominator or operating conditions.",
+        "question_type": "empirical",
+        "parent_id": "Q1",
+        "depends_on": [],
+        "status": "open",
+        "presuppositions": [],
+        "search_topic": "",
+        "scope": {
+          "population": "completed orders at Vellum packing cooperative",
+          "comparison": "bundled versus immediate task notifications",
+          "outcome": "after-hours logging labour minutes per completed order",
+          "period": "six-week trial",
+          "relation": "unknown",
+          "magnitude": null,
+          "narrower_than": [],
+          "parent_scope": {}
+        }
+      },
+      {
+        "id": "Q5",
+        "text": "Did bundling reduce material waste per completed order?",
+        "answerhood": "State the direction of the specified comparison, retaining its population, outcome, period, and denominator or operating conditions.",
+        "question_type": "empirical",
+        "parent_id": "Q1",
+        "depends_on": [],
+        "status": "open",
+        "presuppositions": [],
+        "search_topic": "",
+        "scope": {
+          "population": "completed orders at Vellum packing cooperative",
+          "comparison": "bundled versus immediate task notifications",
+          "outcome": "material waste grams per completed order",
+          "period": "six-week trial",
+          "relation": "unknown",
+          "magnitude": null,
+          "narrower_than": [],
+          "parent_scope": {}
+        }
+      }
+    ],
+    "claims": [
+      {
+        "id": "C1",
+        "text": "Bundled task notifications provided a positive net labour-time benefit per completed order during the six-week Vellum trial.",
+        "issue_id": "Q1",
+        "kind": "substantive",
+        "contrary_ids": [
+          "C2",
+          "C3"
+        ],
+        "proof_standard": null,
+        "credence": null,
+        "origin": "proposer",
+        "rationale": "",
+        "scope": {
+          "population": "completed orders at Vellum packing cooperative",
+          "comparison": "bundled versus immediate task notifications",
+          "outcome": "overall labour time per completed order",
+          "period": "six-week trial",
+          "relation": "reduces",
+          "magnitude": null,
+          "narrower_than": [],
+          "parent_scope": {}
+        },
+        "target": {
+          "population": "completed orders at Vellum packing cooperative",
+          "comparator": "bundled versus immediate task notifications",
+          "outcome": "overall labour time per completed order",
+          "horizon": "six-week trial"
+        },
+        "superseded_by": null,
+        "revision_of": null,
+        "created_by_move": "",
+        "created_round": 0,
+        "critique_round": 0,
+        "review_note": "",
+        "answers_issue": true
+      },
+      {
+        "id": "C2",
+        "text": "Bundled task notifications provided no positive net labour-time benefit per completed order during the six-week Vellum trial.",
+        "issue_id": "Q1",
+        "kind": "null",
+        "contrary_ids": [
+          "C1"
+        ],
+        "proof_standard": null,
+        "credence": null,
+        "origin": "proposer",
+        "rationale": "",
+        "scope": {
+          "population": "completed orders at Vellum packing cooperative",
+          "comparison": "bundled versus immediate task notifications",
+          "outcome": "overall labour time per completed order",
+          "period": "six-week trial",
+          "relation": "unknown",
+          "magnitude": null,
+          "narrower_than": [],
+          "parent_scope": {}
+        },
+        "target": {
+          "population": "completed orders at Vellum packing cooperative",
+          "comparator": "bundled versus immediate task notifications",
+          "outcome": "overall labour time per completed order",
+          "horizon": "six-week trial"
+        },
+        "superseded_by": null,
+        "revision_of": null,
+        "created_by_move": "",
+        "created_round": 0,
+        "critique_round": 0,
+        "review_note": "",
+        "answers_issue": true
+      },
+      {
+        "id": "C3",
+        "text": "Bundled task notifications had exactly zero net effect on labour time per completed order during the six-week Vellum trial.",
+        "issue_id": "Q1",
+        "kind": "null",
+        "contrary_ids": [
+          "C1"
+        ],
+        "proof_standard": null,
+        "credence": null,
+        "origin": "proposer",
+        "rationale": "",
+        "scope": {
+          "population": "completed orders at Vellum packing cooperative",
+          "comparison": "bundled versus immediate task notifications",
+          "outcome": "overall labour time per completed order",
+          "period": "six-week trial",
+          "relation": "no_effect",
+          "magnitude": null,
+          "narrower_than": [],
+          "parent_scope": {}
+        },
+        "target": {
+          "population": "completed orders at Vellum packing cooperative",
+          "comparator": "bundled versus immediate task notifications",
+          "outcome": "overall labour time per completed order",
+          "horizon": "six-week trial"
+        },
+        "superseded_by": null,
+        "revision_of": null,
+        "created_by_move": "",
+        "created_round": 0,
+        "critique_round": 0,
+        "review_note": "",
+        "answers_issue": true
+      },
+      {
+        "id": "C4",
+        "text": "Bundled task notifications reduced interruption-recovery labour per completed order during the six-week Vellum trial.",
+        "issue_id": "Q2",
+        "kind": "substantive",
+        "contrary_ids": [],
+        "proof_standard": null,
+        "credence": null,
+        "origin": "proposer",
+        "rationale": "",
+        "scope": {
+          "population": "completed orders at Vellum packing cooperative",
+          "comparison": "bundled versus immediate task notifications",
+          "outcome": "interruption-recovery labour minutes per completed order",
+          "period": "six-week trial",
+          "relation": "reduces",
+          "magnitude": null,
+          "narrower_than": [],
+          "parent_scope": {}
+        },
+        "target": {
+          "population": "completed orders at Vellum packing cooperative",
+          "comparator": "bundled versus immediate task notifications",
+          "outcome": "interruption-recovery labour minutes per completed order",
+          "horizon": "six-week trial"
+        },
+        "superseded_by": null,
+        "revision_of": null,
+        "created_by_move": "",
+        "created_round": 0,
+        "critique_round": 0,
+        "review_note": "",
+        "answers_issue": true
+      },
+      {
+        "id": "C5",
+        "text": "Bundled task notifications increased handoff-correction labour per completed order during the six-week Vellum trial.",
+        "issue_id": "Q3",
+        "kind": "substantive",
+        "contrary_ids": [],
+        "proof_standard": null,
+        "credence": null,
+        "origin": "proposer",
+        "rationale": "",
+        "scope": {
+          "population": "completed orders at Vellum packing cooperative",
+          "comparison": "bundled versus immediate task notifications",
+          "outcome": "handoff-correction labour minutes per completed order",
+          "period": "six-week trial",
+          "relation": "increases",
+          "magnitude": null,
+          "narrower_than": [],
+          "parent_scope": {}
+        },
+        "target": {
+          "population": "completed orders at Vellum packing cooperative",
+          "comparator": "bundled versus immediate task notifications",
+          "outcome": "handoff-correction labour minutes per completed order",
+          "horizon": "six-week trial"
+        },
+        "superseded_by": null,
+        "revision_of": null,
+        "created_by_move": "",
+        "created_round": 0,
+        "critique_round": 0,
+        "review_note": "",
+        "answers_issue": true
+      },
+      {
+        "id": "C6",
+        "text": "Bundled task notifications reduced after-hours logging labour per completed order during the six-week Vellum trial.",
+        "issue_id": "Q4",
+        "kind": "substantive",
+        "contrary_ids": [],
+        "proof_standard": null,
+        "credence": null,
+        "origin": "proposer",
+        "rationale": "",
+        "scope": {
+          "population": "completed orders at Vellum packing cooperative",
+          "comparison": "bundled versus immediate task notifications",
+          "outcome": "after-hours logging labour minutes per completed order",
+          "period": "six-week trial",
+          "relation": "reduces",
+          "magnitude": null,
+          "narrower_than": [],
+          "parent_scope": {}
+        },
+        "target": {
+          "population": "completed orders at Vellum packing cooperative",
+          "comparator": "bundled versus immediate task notifications",
+          "outcome": "after-hours logging labour minutes per completed order",
+          "horizon": "six-week trial"
+        },
+        "superseded_by": null,
+        "revision_of": null,
+        "created_by_move": "",
+        "created_round": 0,
+        "critique_round": 0,
+        "review_note": "",
+        "answers_issue": true
+      },
+      {
+        "id": "C7",
+        "text": "Bundled task notifications reduced material waste per completed order during the six-week Vellum trial.",
+        "issue_id": "Q5",
+        "kind": "substantive",
+        "contrary_ids": [],
+        "proof_standard": null,
+        "credence": null,
+        "origin": "proposer",
+        "rationale": "",
+        "scope": {
+          "population": "completed orders at Vellum packing cooperative",
+          "comparison": "bundled versus immediate task notifications",
+          "outcome": "material waste grams per completed order",
+          "period": "six-week trial",
+          "relation": "reduces",
+          "magnitude": null,
+          "narrower_than": [],
+          "parent_scope": {}
+        },
+        "target": {
+          "population": "completed orders at Vellum packing cooperative",
+          "comparator": "bundled versus immediate task notifications",
+          "outcome": "material waste grams per completed order",
+          "horizon": "six-week trial"
+        },
+        "superseded_by": null,
+        "revision_of": null,
+        "created_by_move": "",
+        "created_round": 0,
+        "critique_round": 0,
+        "review_note": "",
+        "answers_issue": true
+      }
+    ],
+    "evidence": [],
+    "sources": [
+      {
+        "id": "S1",
+        "url": "https://example.invalid/inquiry-battery/workplace",
+        "title": "Vellum Bundled Notification Trial: Labour-Time Components and Overall Assessment",
+        "publisher": "Fictional Vellum packing cooperative",
+        "date": "2026-11-29",
+        "fetched_at": "2026-11-29T12:00:00Z",
+        "kind": "primary",
+        "derived_from": null,
+        "derived_from_note": "",
+        "competence": "",
+        "incentives": "",
+        "text_path": "sources/S1.txt",
+        "query": "",
+        "read_fully": false
+      }
+    ],
+    "arguments": [],
+    "main_issue_id": "Q1"
+  },
+  "tests": [],
+  "reflections": [],
+  "stop_assessments": [],
+  "conclusion": null,
+  "evaluation": null,
+  "notes": [
+    "Synthetic inquiry packet: all organisations, periods, measurements, and records are fictional.",
+    "The gold labels were drafted by AI and have not been human-reviewed."
+  ],
+  "llm_usage": [],
+  "llm_config": {},
+  "counter_drops": [],
+  "claim_reasons": {},
+  "response_dispositions": {},
+  "discharge_attempts": [],
+  "candidates": [],
+  "recall_done": false,
+  "literature_requests_done": []
+}

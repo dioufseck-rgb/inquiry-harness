@@ -1,0 +1,98 @@
+{
+  "reviewed": false,
+  "reviewed_by": "",
+  "drafted_by": "AI, 2026-11-29. Source and labels were authored together as a synthetic test; no human review is claimed.",
+  "source": "experiments/improve/battery-v1/cases/population/run/sources/S1.txt",
+  "policy": "Directions express partial relevance to the particular claim: for means partial support, against means partial opposition, and neutral means no directional bearing. Direction is separate from strength, evidential sufficiency, entailment, and final acceptance. Incompleteness, observational design, or a population difference alone does not require neutrality. Unstated directions count as neutral only after the fact has been extracted. These labels are AI-drafted and unreviewed.",
+  "notes": "Tests correct subgroup, term, and outcome attachment for directly recorded comparisons. Opposite accuracy directions occur across groups and terms. Neutral controls use an independent attendance endpoint; no pair forces neutrality solely because evidence concerns a different population or period.",
+  "items": [
+    {
+      "id": "G1",
+      "text": "Among Cohort A novices in the first term, mean score-reading accuracy was 78% with Lantern rehearsal and 70% with standard rehearsal.",
+      "required": true,
+      "match_all": [
+        "novices",
+        "first term",
+        "score.reading",
+        "78\\s*%",
+        "70\\s*%"
+      ],
+      "directions": {
+        "C1": "for",
+        "C2": "against",
+        "C4": "neutral"
+      },
+      "rationale": {
+        "C1": "The specified novice first-term comparison favours Lantern.",
+        "C2": "The same recorded comparison opposes a lower Lantern value.",
+        "C4": "Score-reading accuracy is a separate endpoint from return attendance; no attendance comparison is reported by this fact."
+      }
+    },
+    {
+      "id": "G2",
+      "text": "Among Cohort A veterans in the first term, mean score-reading accuracy was 84% with Lantern rehearsal and 88% with standard rehearsal.",
+      "required": true,
+      "match_all": [
+        "veterans",
+        "first term",
+        "score.reading",
+        "84\\s*%",
+        "88\\s*%"
+      ],
+      "directions": {
+        "C3": "against",
+        "C7": "for",
+        "C4": "neutral"
+      },
+      "rationale": {
+        "C3": "The specified veteran first-term comparison has a lower Lantern value.",
+        "C7": "This directly supports the lower Lantern value for veterans.",
+        "C4": "The veteran accuracy measurement does not report novice return attendance; the neutral control changes the endpoint as well as subgroup."
+      }
+    },
+    {
+      "id": "G3",
+      "text": "Among Cohort A novices in the first term, return attendance was 65% with Lantern rehearsal and 60% with standard rehearsal.",
+      "required": true,
+      "match_all": [
+        "novices",
+        "first term",
+        "return attendance",
+        "65\\s*%",
+        "60\\s*%"
+      ],
+      "directions": {
+        "C4": "for",
+        "C1": "neutral",
+        "C2": "neutral"
+      },
+      "rationale": {
+        "C4": "The specified novice attendance comparison favours Lantern.",
+        "C1": "Attendance and score-reading accuracy are separately recorded endpoints; this fact gives no accuracy result.",
+        "C2": "The attendance comparison also does not support a lower accuracy value."
+      }
+    },
+    {
+      "id": "G4",
+      "text": "Among the same Cohort A novices in the following term, mean score-reading accuracy was 72% with Lantern rehearsal and 75% with standard rehearsal.",
+      "required": true,
+      "match_all": [
+        "novices",
+        "following term",
+        "score.reading",
+        "72\\s*%",
+        "75\\s*%"
+      ],
+      "directions": {
+        "C5": "against",
+        "C6": "for",
+        "C4": "neutral"
+      },
+      "rationale": {
+        "C5": "The specified following-term accuracy comparison has a lower Lantern value.",
+        "C6": "The following-term result directly supports the lower Lantern value.",
+        "C4": "Following-term accuracy does not report the distinct first-term attendance endpoint."
+      }
+    }
+  ]
+}

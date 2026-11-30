@@ -1,0 +1,27 @@
+Parcel Relay: Component Tests and Integrated Service Coverage
+
+Merevale Logistics Test Group (fictional)
+
+Requirements and architecture
+
+This synthetic report describes a fictional parcel relay. The service requirement is at least 99.0% completed parcels in each operating period, assessed end to end. Completion requires correct label decoding, successful status-packet transmission, physical handoff, and a stored final receipt. Separate component tests exercise only named stages. The daytime and overnight configurations use different handoff schedules and receipt-queue settings.
+
+Label-reader component
+
+On an isolated label-reader bench, 9,995 of 10,000 labels were decoded correctly (99.95%); this test bypassed transport, handoff, and final-receipt processing.
+
+Integrated daytime operation
+
+In the integrated daytime trial, 9,990 of 10,000 parcels reached the correct destination and produced a final receipt (99.90% completion; 95% CI 99.82% to 99.95%).
+
+Overnight radio component
+
+An overnight radio-only bench delivered 2,999 of 3,000 status packets (99.97%); it bypassed label reading, parcel handoff, and the final-receipt queue.
+
+Missing integrated overnight coverage
+
+No integrated overnight trial was run: there are zero overnight records covering both parcel handoff and final receipt, and no assumed independence of subsystems.
+
+Trial boundaries
+
+The three reported trials used different test records and did not count the same observation twice. Bench fixtures supplied ideal inputs at bypassed stages. The daytime trial used the complete daytime workflow. Overnight scheduling changes affect stages absent from the radio bench. No conversion from packet delivery to completed parcels was specified, and the report offers no rule for multiplying component rates into a system completion rate.

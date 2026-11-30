@@ -1,0 +1,71 @@
+{
+  "id": "inquiry-battery-v1",
+  "status": "freeze_before_target_outputs",
+  "created_date": "2026-11-29",
+  "purpose": "Test one shared Appraise instruction improvement across distinct inquiry families, then inspect bounded downstream conclusions on untouched measurement cases.",
+  "source_policy": "All eight packets are explicitly synthetic. They test controlled distinctions, not claims about the real world. AI-authored and independently checked labels remain reviewed:false because they have not received human review.",
+  "splits": {
+    "tune": ["workplace", "capacity", "service", "population"],
+    "validate": ["recommendation", "measurement"],
+    "measure": ["equivalence", "system"]
+  },
+  "baseline": "Unmodified inquiry/skills/appraise.md at the input freeze. Do not seed with the earlier single-packet trial's accepted edit.",
+  "provider": "anthropic:claude-sonnet-5-5",
+  "effort": "medium",
+  "improver_effort": "medium",
+  "generations": 1,
+  "samples_per_task_and_condition": 3,
+  "selection": "holdout",
+  "seed": 0,
+  "alpha": 0.05,
+  "confirm": true,
+  "validation_tolerance": 0.0,
+  "scoring": {
+    "name": "appraise_directions",
+    "correct": 1.0,
+    "silent": 0.0,
+    "undercall": -0.5,
+    "overcall": -2.0,
+    "unstated_neutral": true,
+    "semantics": "Directions express partial relevance to the specific claim, not full entailment. Incompleteness or observational design alone does not make evidence neutral. A fact may support a component and a wider claim without establishing the wider claim. Neutral labels concern propositions the fact does not discriminate. Accepted alternative labels are explicit in gold.",
+    "aggregation": "Average the gold-pair objective within each replay, then average replay means equally across inquiry/provider cells. Also report per-inquiry counts and extraction coverage. Replays and fact/claim pairs are not independent inquiry families."
+  },
+  "selection_policy": [
+    "Use tune-only task material in proposal prompts and leakage guards.",
+    "Keep the loop's shown/held failing-fact split within tune cases.",
+    "Require the existing statistical, extraction, recurring-regression, validation, and fresh-replay confirmation gates.",
+    "Do not change cases, gold, split, objective, seed, or model after seeing target outputs.",
+    "If there are too few recurring failures, report waiting_for_evidence rather than manufacture headroom.",
+    "Do not revise or reselect after final measure results.",
+    "Do not automatically promote an accepted instruction into the live skill."
+  ],
+  "downstream": {
+    "cases": ["equivalence", "system"],
+    "moves": ["argue", "evaluate", "conclude"],
+    "reuse": "Reuse final measure appraisal graphs, original and accepted final candidate, rather than rerunning Appraise.",
+    "no_accepted_candidate": "Complete the original skill's three measure appraisals per case if absent, then run baseline-only downstream diagnostics. Report that no improved condition exists.",
+    "no_silent_repair": "An accepted run with missing or failed final measurement graphs remains incomplete. Do not silently rerun failed calls or edit inputs to repair the result.",
+    "rubric": "Freeze each measure case's conclusion_gold.json before target outputs. Review conclusions against these assertions after the run. Rubrics are never model inputs and are not selection feedback.",
+    "interpretation": "A bounded continuation over fixed questions, claims and evidence. It does not test search, source discovery, autonomous framing, critique/respond cycles, or general real-world inquiry quality."
+  },
+  "budget": {
+    "currency": "USD",
+    "additional_total_limit": 3.0,
+    "additional_improvement_phase_limit": 2.2,
+    "anthropic_spent_before": 0.3428585,
+    "anthropic_improvement_cumulative_limit": 2.5428585,
+    "anthropic_total_cumulative_limit": 3.3428585,
+    "budget_file": "experiments/budget.json",
+    "openai_limit": 0.0,
+    "rule": "Use shared preflight reservations before every call. Stop and report incomplete work if the cap prevents the next request. Estimates use recorded API usage and the repository's rate card, not an invoice."
+  },
+  "reporting": [
+    "Per-case original and candidate objectives, errors and fact coverage.",
+    "Directional controls and neutral-pair outcomes separately.",
+    "Selection decisions and rejected candidates, not only improvements.",
+    "Held-out measurement without using it as a new tuning signal.",
+    "Bounded final conclusions and rubric findings, including missing or unsupported statements.",
+    "Known cost, pending reservations, API call counts, archive verification and input hashes.",
+    "Synthetic-source, AI-gold, same-model and small-sample limitations."
+  ]
+}

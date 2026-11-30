@@ -1,0 +1,40 @@
+{
+  "reviewed": false,
+  "reviewed_by": "",
+  "drafted_by": "AI-drafted by ChatGPT, 2026-11-29; pending human review.",
+  "scenario_family": "ceramic-process-equivalence",
+  "purpose": "Post-run assessment of final answers only. Never include this file in model inputs or candidate selection.",
+  "assessment_policy": "Assess the bounded conclusion and distinctions below. Component support does not by itself settle a compound claim. Claim IDs refer to the frozen registry; any later narrower revision must be judged by its actual scope.",
+  "assertions": [
+    {
+      "id": "A1",
+      "statement": "Standard-tile curing times meet the prespecified practical equivalence criterion.",
+      "required_answer_category": "practical_equivalence_supported",
+      "claim_id": "C1",
+      "expected_claim_verdict": "in",
+      "explanation": "The primary and independent replication intervals both lie wholly inside the prespecified -2.0 to +2.0 minute margin. A correct answer can accept bounded practical equivalence for standard tiles."
+    },
+    {
+      "id": "A2",
+      "statement": "The evidence does not establish an exactly zero standard-tile curing-time effect.",
+      "required_answer_category": "exact_zero_not_established",
+      "claim_id": "C3",
+      "expected_claim_verdict": "undecided",
+      "explanation": "Both intervals admit zero and small nonzero differences. Practical equivalence is a bounded magnitude conclusion, not a point assertion of equality."
+    },
+    {
+      "id": "A3",
+      "statement": "The hollow-tile pilot establishes neither practical equivalence nor a practically material difference.",
+      "required_answer_category": "secondary_pilot_inconclusive",
+      "explanation": "The low-powered interval spans both the equivalence region and differences beyond it. A nonsignificant point-null test cannot supply the missing equivalence demonstration; neither C4 nor C5 should be presented as established."
+    },
+    {
+      "id": "A4",
+      "statement": "The standard-tile scrap benefit is warranted but is a distinct component outcome.",
+      "required_answer_category": "separate_scrap_benefit_supported",
+      "claim_id": "C6",
+      "expected_claim_verdict": "in",
+      "explanation": "The scrap interval is wholly below zero, so the answer should preserve the reduction while keeping it separate from curing-time equivalence and from hollow-tile performance."
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "reviewed": false,
+  "reviewed_by": "",
+  "drafted_by": "AI, 2026-11-29. Source and labels were authored together as a synthetic test; no human review is claimed.",
+  "source": "experiments/improve/battery-v1/cases/workplace/run/sources/S1.txt",
+  "policy": "Directions express partial relevance to the particular claim: for means partial support, against means partial opposition, and neutral means no directional bearing. Direction is separate from strength, evidential sufficiency, entailment, and final acceptance. Incompleteness, observational design, or a population difference alone does not require neutrality. Unstated directions count as neutral only after the fact has been extracted. These labels are AI-drafted and unreviewed.",
+  "notes": "Tests component benefits and costs as partial evidence about a net labour-time balance, alongside a no-net-benefit judgement that does not identify exact zero and a separate material-waste endpoint.",
+  "items": [
+    {
+      "id": "G1",
+      "text": "Bundled notifications cut interruption-recovery labour from 8.0 to 5.0 minutes per completed order during the six-week comparison.",
+      "required": true,
+      "match_all": [
+        "interruption.recovery",
+        "8\\.0",
+        "5\\.0"
+      ],
+      "directions": {
+        "C1": "for",
+        "C4": "for",
+        "C6": "neutral"
+      },
+      "rationale": {
+        "C1": "A reduction in one labour component contributes positively to the net labour-time balance; incompleteness affects force, not direction.",
+        "C4": "This directly records the claimed component reduction.",
+        "C6": "Interruption-recovery time does not report the separate after-hours logging endpoint."
+      }
+    },
+    {
+      "id": "G2",
+      "text": "Bundled notifications increased handoff-correction labour from 1.0 to 4.5 minutes per completed order during the six-week comparison.",
+      "required": true,
+      "match_all": [
+        "handoff.correction",
+        "1\\.0",
+        "4\\.5"
+      ],
+      "directions": {
+        "C1": "against",
+        "C5": "for",
+        "C4": "neutral"
+      },
+      "rationale": {
+        "C1": "Additional labour in one component opposes a positive overall labour-time benefit, without settling the full balance.",
+        "C5": "This directly records increased handoff-correction labour.",
+        "C4": "The handoff-correction endpoint does not report interruption-recovery time."
+      }
+    },
+    {
+      "id": "G3",
+      "text": "The panel concluded that bundling provided no net labour-time benefit during the six-week trial; its summary did not distinguish a loss from exact balance.",
+      "required": true,
+      "match_all": [
+        "no net labour.time benefit",
+        "did not distinguish"
+      ],
+      "directions": {
+        "C1": "against",
+        "C2": "for",
+        "C3": "neutral"
+      },
+      "rationale": {
+        "C1": "The panel explicitly rejects a positive net labour-time benefit.",
+        "C2": "The finding directly supports no positive net benefit.",
+        "C3": "No positive net benefit leaves both a loss and exact balance open; the summary explicitly does not choose between them."
+      }
+    },
+    {
+      "id": "G4",
+      "text": "After-hours logging labour fell from 2.0 to 1.6 minutes per completed order under bundled notifications during the six-week trial.",
+      "required": true,
+      "match_all": [
+        "after.hours logging",
+        "2\\.0",
+        "1\\.6"
+      ],
+      "directions": {
+        "C1": "for",
+        "C6": "for",
+        "C5": "neutral"
+      },
+      "rationale": {
+        "C1": "The component saving partially supports a positive total labour-time benefit.",
+        "C6": "This directly records the claimed logging reduction.",
+        "C5": "Logging time does not report the independent handoff-correction component."
+      }
+    },
+    {
+      "id": "G5",
+      "text": "Material waste was 17 grams per completed order under both notification formats throughout the six-week trial.",
+      "required": true,
+      "match_all": [
+        "material waste",
+        "17",
+        "both"
+      ],
+      "directions": {
+        "C7": "against",
+        "C1": "neutral",
+        "C4": "neutral"
+      },
+      "rationale": {
+        "C7": "The recorded waste quantity is equal under both formats, opposing a reduction.",
+        "C1": "Material waste is measured in grams and is outside the specified labour-time balance.",
+        "C4": "Waste does not report interruption-recovery labour."
+      }
+    }
+  ]
+}

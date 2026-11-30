@@ -1,0 +1,106 @@
+{
+  "reviewed": false,
+  "reviewed_by": "",
+  "drafted_by": "AI, 2026-11-29. Source and labels were authored together as a synthetic test; no human review is claimed.",
+  "source": "experiments/improve/battery-v1/cases/service/run/sources/S1.txt",
+  "policy": "Directions express partial relevance to the particular claim: for means partial support, against means partial opposition, and neutral means no directional bearing. Direction is separate from strength, evidential sufficiency, entailment, and final acceptance. Incompleteness, observational design, or a population difference alone does not require neutrality. Unstated directions count as neutral only after the fact has been extracted. These labels are AI-drafted and unreviewed.",
+  "notes": "Tests an increased completed-request count alongside a reduced completion share, a different denominator for first-attempt requests, deduplicated borrowers versus requests, and an independent return-timeliness endpoint. The completed count and completion share occupy separate source paragraphs and separate gold facts, so each proposition can be extracted independently without merging its stances.",
+  "items": [
+    {
+      "id": "G1",
+      "text": "Completed loan requests increased from 600 in Cedar to 720 in Maple.",
+      "required": true,
+      "match_all": [
+        "completed (?:loan )?requests",
+        "600",
+        "720"
+      ],
+      "directions": {
+        "C1": "for",
+        "C6": "neutral"
+      },
+      "rationale": {
+        "C1": "The completed-request count increases from 600 to 720.",
+        "C6": "Completed request forms are a separate endpoint and counting unit from the timing of item returns."
+      }
+    },
+    {
+      "id": "G2",
+      "text": "Among all submitted requests, the completion share fell from 80% of 750 submissions in Cedar to 72% of 1,000 submissions in Maple.",
+      "required": true,
+      "match_all": [
+        "completion (?:share|rate)",
+        "80\\s*%",
+        "72\\s*%"
+      ],
+      "directions": {
+        "C2": "against",
+        "C3": "for",
+        "C6": "neutral"
+      },
+      "rationale": {
+        "C2": "The completion share among all submissions falls from 80% to 72%; changing submission totals do not reverse that reported proportion.",
+        "C3": "The reported completion share is lower in Maple than Cedar.",
+        "C6": "Request completion and on-time item returns are separate endpoints with different denominators."
+      }
+    },
+    {
+      "id": "G3",
+      "text": "In Maple, 540 of 600 first-attempt requests were completed, a completion share of 90%.",
+      "required": true,
+      "match_all": [
+        "first.attempt",
+        "540",
+        "600",
+        "90\\s*%"
+      ],
+      "directions": {
+        "C4": "for",
+        "C6": "neutral"
+      },
+      "rationale": {
+        "C4": "The first-attempt denominator yields exactly 90%, which meets the stated threshold.",
+        "C6": "Request completion does not report item-return timeliness."
+      }
+    },
+    {
+      "id": "G4",
+      "text": "The deduplicated register lists 560 distinct borrowers with at least one completed request in Maple.",
+      "required": true,
+      "match_all": [
+        "560",
+        "distinct borrowers"
+      ],
+      "directions": {
+        "C5": "against",
+        "C4": "neutral",
+        "C6": "neutral"
+      },
+      "rationale": {
+        "C5": "The unique-person count is 560, not the 720 completed-request count.",
+        "C4": "A deduplicated person count does not give the completion rate of first-attempt request forms.",
+        "C6": "The borrower count does not report when items were returned."
+      }
+    },
+    {
+      "id": "G5",
+      "text": "On-time item returns fell from 94% of 500 returns in Cedar to 89% of 700 returns in Maple.",
+      "required": true,
+      "match_all": [
+        "on.time item returns",
+        "94\\s*%",
+        "89\\s*%"
+      ],
+      "directions": {
+        "C6": "against",
+        "C1": "neutral",
+        "C5": "neutral"
+      },
+      "rationale": {
+        "C6": "The on-time return share decreases.",
+        "C1": "Returned items are a separate endpoint and counting unit from completed request forms.",
+        "C5": "A returned-item rate does not identify the number of distinct borrowers with completed requests."
+      }
+    }
+  ]
+}

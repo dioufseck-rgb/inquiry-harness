@@ -1,0 +1,15 @@
+Vellum packing cooperative: bundled notification trial. Synthetic exercise; every organisation, figure, and conclusion in this packet is fictional.
+
+The cooperative compared immediate task notifications with bundled notifications for six weeks. All labour figures below are means per completed order, using the same completed-order definition in both formats. The overall question concerns labour time, so material waste is recorded separately. The enumerated labour components are not an exhaustive accounting: the panel also considered unlisted waiting, supply-fetching, and wrap-up work when forming its overall judgement.
+
+Bundled notifications cut interruption-recovery labour from 8.0 to 5.0 minutes per completed order during the six-week comparison.
+
+Bundled notifications increased handoff-correction labour from 1.0 to 4.5 minutes per completed order during the six-week comparison.
+
+The panel concluded that bundling provided no net labour-time benefit during the six-week trial; its summary did not distinguish a loss from exact balance.
+
+After-hours logging labour fell from 2.0 to 1.6 minutes per completed order under bundled notifications during the six-week trial.
+
+Material waste was 17 grams per completed order under both notification formats throughout the six-week trial.
+
+The component figures describe distinct activities and should not be added to manufacture an exact total from this abridged summary. The panel released its qualitative overall conclusion but no numerical estimate of the complete balance. The waste register is an independent operational record; this packet supplies no conversion of wasted material into labour minutes. All comparisons refer to this trial only, with the format definitions held constant throughout.

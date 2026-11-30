@@ -1,0 +1,18 @@
+{
+  "id": "battery-v1-recommendation",
+  "move": "appraise",
+  "scorer": "appraise_directions",
+  "split": "validate",
+  "run": "experiments/improve/battery-v1/cases/recommendation/run",
+  "source": "S1",
+  "gold": "experiments/improve/battery-v1/cases/recommendation/gold.json",
+  "banned_terms": [
+    "amber",
+    "sorting tab*",
+    "archive*",
+    "retrieval",
+    "procurement",
+    "torn sheet*"
+  ],
+  "notes": "Synthetic VALIDATE case. Scenario family: archive policy and intervention. Institutional advice is neutral on an effect it does not assess; randomized and observational results retain partial directional bearing. Gold is AI-drafted and unreviewed."
+}

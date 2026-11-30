@@ -1,0 +1,17 @@
+{
+  "id": "battery-v1-equivalence",
+  "move": "appraise",
+  "scorer": "appraise_directions",
+  "split": "measure",
+  "run": "experiments/improve/battery-v1/cases/equivalence/run",
+  "source": "S1",
+  "gold": "experiments/improve/battery-v1/cases/equivalence/gold.json",
+  "banned_terms": [
+    "Helix",
+    "tile*",
+    "curing",
+    "scrap",
+    "ceramic*"
+  ],
+  "notes": "Synthetic MEASURE case. Scenario family: ceramic-process equivalence. One main issue; exact equality, a different population, and scrap are component findings. Reserved for reporting, not candidate proposal or selection. conclusion_gold.json is post-run assessment only and must never enter model inputs. Gold is AI-drafted and unreviewed."
+}

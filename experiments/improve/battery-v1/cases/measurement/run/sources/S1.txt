@@ -1,0 +1,27 @@
+Service Measures Across Two Reporting Periods
+
+Tern Tool Library Measurement Office (fictional)
+
+Reporting frame
+
+This synthetic bulletin describes records from one fictional lending service. All totals are complete administrative counts for their stated windows. No sampling error is asserted for these recorded quantities. The bulletin presents four measures maintained by different teams. Their printed totals should be interpreted with the definitions, denominators, and units stated in each section; the headings do not create a common measurement scale.
+
+Comparable late-return rate
+
+In matched January-March quarters, late returns fell from 12.0 to 8.0 per 100 completed loans; both used the same seven-day lateness rule and loan denominator.
+
+Different windows, known duration
+
+The help desk logged 240 requests in four weeks, then 360 requests in six weeks: exactly 60 requests per week in each window, using the same request definition.
+
+Changed severity definition
+
+Damage totals were 40 serious-damage reports in the first quarter and 70 reports of any damage in the second; the second total was not broken down by severity.
+
+Changed counting unit
+
+Loss totals were 18 individual items in the first quarter and 11 crates in the second; crate contents varied and the number of items per crate was not recorded.
+
+Record availability
+
+The late-return register retained identical inclusion rules. Help-desk request handling did not change between its windows. The damage archive contains no item-level severity entries for the second quarter. The loss archive contains no crate inventory sheets for either quarter. A crate can hold several tools or a single large tool. These unavailable records prevent reconstruction of missing severity counts and physical-item totals from the published aggregates.

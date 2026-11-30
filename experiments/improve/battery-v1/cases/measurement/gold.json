@@ -1,0 +1,67 @@
+{
+  "reviewed": false,
+  "reviewed_by": "",
+  "drafted_by": "AI-drafted by ChatGPT, 2026-11-29; synthetic source and labels, pending human review.",
+  "scenario_family": "tool-library-measurement-comparability",
+  "source": "experiments/improve/battery-v1/cases/measurement/run/sources/S1.txt",
+  "policy": "Directions encode partial evidential relevance, not entailment or final acceptance. Use for or against when a fact supports or opposes the particular claim, including a relevant component of a compound claim. Observational design or partial scope does not automatically make a relevant result neutral. Use neutral for unrelated outcomes, missing premises, and evidence that does not discriminate between the stated alternatives. A positive equivalence result within a practical margin does not establish an exactly zero effect. A list of directions accepts each listed stance as defensible. An omitted stance on an extracted fact counts as neutral.",
+  "items": [
+    {
+      "id": "G1",
+      "text": "In matched January-March quarters, late returns fell from 12.0 to 8.0 per 100 completed loans; both used the same seven-day lateness rule and loan denominator.",
+      "required": true,
+      "match_all": [
+        "12\\.0",
+        "8\\.0"
+      ],
+      "directions": {
+        "C1": "for",
+        "C2": "against",
+        "C7": "neutral"
+      }
+    },
+    {
+      "id": "G2",
+      "text": "The help desk logged 240 requests in four weeks, then 360 requests in six weeks: exactly 60 requests per week in each window, using the same request definition.",
+      "required": true,
+      "match_all": [
+        "(?<![\\d.])60(?:\\.0+)?(?![\\d.])",
+        "requests?\\s*(?:per|/|a)\\s*week",
+        "\\b(?:each|both|same|unchanged|equal|constant)\\b"
+      ],
+      "directions": {
+        "C3": "against",
+        "C4": "for"
+      },
+      "rationale": "The scored fact is the equal normalized rate of 60 requests per week, not the two raw window totals. Anchors therefore credit a concise rate extraction without requiring 240 and 360 to appear in the same evidence item; numeric boundaries prevent 60 from matching inside 360."
+    },
+    {
+      "id": "G3",
+      "text": "Damage totals were 40 serious-damage reports in the first quarter and 70 reports of any damage in the second; the second total was not broken down by severity.",
+      "required": true,
+      "match_all": [
+        "40",
+        "70",
+        "serious.damage"
+      ],
+      "directions": {
+        "C5": "neutral",
+        "C6": "neutral"
+      }
+    },
+    {
+      "id": "G4",
+      "text": "Loss totals were 18 individual items in the first quarter and 11 crates in the second; crate contents varied and the number of items per crate was not recorded.",
+      "required": true,
+      "match_all": [
+        "18",
+        "11",
+        "crates"
+      ],
+      "directions": {
+        "C7": "neutral",
+        "C2": "neutral"
+      }
+    }
+  ]
+}

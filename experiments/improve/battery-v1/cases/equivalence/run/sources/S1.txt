@@ -1,0 +1,27 @@
+Helix Curing Process: Equivalence Trials and Exploratory Pilot
+
+Orin Materials Testing Cooperative (fictional)
+
+Protocol and populations
+
+This synthetic report concerns two fictional ceramic curing processes. Before collecting outcomes, the cooperative specified a practical curing-time margin of two minutes in either direction. Negative differences mean shorter time with Helix. The standard-tile trial and its replication independently randomized batches, used the same tile specification, and followed their registered equivalence procedures. The hollow-tile pilot used a different tile construction and was exploratory.
+
+Primary standard-tile equivalence result
+
+In the standard-tile trial, Helix-minus-reference mean curing time was 0.4 minutes (90% CI -0.6 to 1.4), entirely inside the prespecified -2.0 to +2.0 minute equivalence margin.
+
+Exploratory hollow-tile pilot
+
+The hollow-tile pilot had eight batches: mean difference 0.3 minutes (95% CI -6.0 to 6.6; p=0.91). It was not sized for an equivalence test.
+
+Separate scrap endpoint
+
+In the standard-tile trial, scrap was 4.1% with Helix and 9.3% with reference; the 95% CI for the Helix-minus-reference difference was -7.1 to -3.3 percentage points.
+
+Independent standard-tile replication
+
+An independently randomized standard-tile replication found a curing-time difference of 0.1 minutes (90% CI -0.7 to 0.9), inside the same prespecified -2.0 to +2.0 minute margin.
+
+Design and reporting notes
+
+The primary standard-tile experiment included 240 batches and the replication included 160 new batches. The two experiments did not reuse tiles or measurements. Their equivalence intervals used the confidence level specified in advance. Scrap was a separately registered endpoint in the primary experiment. Pilot results were not pooled with standard-tile data, and no follow-up equivalence experiment on hollow tiles was available.

@@ -1,0 +1,400 @@
+{
+  "id": "battery-v1-service",
+  "question": "Between Period Cedar and Period Maple, did the Rill lending desk complete more loan requests and improve its completion share, and what do the records show about first-attempt requests, unique borrowers, and on-time item returns?",
+  "created_at": "2026-11-29T12:00:00Z",
+  "phase": "inquiring",
+  "round": 0,
+  "framing": {
+    "restatement": "Between Period Cedar and Period Maple, did the Rill lending desk complete more loan requests and improve its completion share, and what do the records show about first-attempt requests, unique borrowers, and on-time item returns?",
+    "question_type": "empirical",
+    "scope_in": [
+      "Fictional Rill lending desk; Period Cedar compared with Period Maple.",
+      "Completed-request counts, all-submission completion share, first-attempt completion share, unique borrowers, and on-time item returns."
+    ],
+    "scope_out": [
+      "Claims about real organisations or real-world effects."
+    ],
+    "presuppositions": [],
+    "answerhood": "Distinguish counts from shares and preserve the denominator, unit of counting, and endpoint for each comparison.",
+    "standard_override": null
+  },
+  "graph": {
+    "issues": [
+      {
+        "id": "Q1",
+        "text": "Between Period Cedar and Period Maple, did the Rill lending desk complete more loan requests and improve its completion share, and what do the records show about first-attempt requests, unique borrowers, and on-time item returns?",
+        "answerhood": "State the direction of the specified comparison, retaining its population, outcome, period, and denominator or operating conditions.",
+        "question_type": "empirical",
+        "parent_id": null,
+        "depends_on": [],
+        "status": "open",
+        "presuppositions": [],
+        "search_topic": "",
+        "scope": {
+          "population": "Rill lending desk",
+          "comparison": "",
+          "outcome": "request completions, distinct borrowers, and item-return timeliness",
+          "period": "Period Cedar and Period Maple",
+          "relation": "unknown",
+          "magnitude": null,
+          "narrower_than": [],
+          "parent_scope": {}
+        }
+      },
+      {
+        "id": "Q2",
+        "text": "Did the count of completed requests increase?",
+        "answerhood": "State the direction of the specified comparison, retaining its population, outcome, period, and denominator or operating conditions.",
+        "question_type": "empirical",
+        "parent_id": "Q1",
+        "depends_on": [],
+        "status": "open",
+        "presuppositions": [],
+        "search_topic": "",
+        "scope": {
+          "population": "Rill lending desk",
+          "comparison": "Maple versus Cedar",
+          "outcome": "count of completed loan requests",
+          "period": "Period Cedar and Period Maple",
+          "relation": "unknown",
+          "magnitude": null,
+          "narrower_than": [],
+          "parent_scope": {}
+        }
+      },
+      {
+        "id": "Q3",
+        "text": "Did the completed-request share among all submissions increase?",
+        "answerhood": "State the direction of the specified comparison, retaining its population, outcome, period, and denominator or operating conditions.",
+        "question_type": "empirical",
+        "parent_id": "Q1",
+        "depends_on": [],
+        "status": "open",
+        "presuppositions": [],
+        "search_topic": "",
+        "scope": {
+          "population": "Rill lending desk",
+          "comparison": "Maple versus Cedar",
+          "outcome": "completed requests divided by all submitted requests",
+          "period": "Period Cedar and Period Maple",
+          "relation": "unknown",
+          "magnitude": null,
+          "narrower_than": [],
+          "parent_scope": {}
+        }
+      },
+      {
+        "id": "Q4",
+        "text": "What share of Maple first-attempt requests were completed?",
+        "answerhood": "State the direction of the specified comparison, retaining its population, outcome, period, and denominator or operating conditions.",
+        "question_type": "empirical",
+        "parent_id": "Q1",
+        "depends_on": [],
+        "status": "open",
+        "presuppositions": [],
+        "search_topic": "",
+        "scope": {
+          "population": "first-attempt requests at Rill lending desk",
+          "comparison": "",
+          "outcome": "completed first-attempt requests divided by all first-attempt requests",
+          "period": "Period Maple",
+          "relation": "unknown",
+          "magnitude": null,
+          "narrower_than": [],
+          "parent_scope": {}
+        }
+      },
+      {
+        "id": "Q5",
+        "text": "How many distinct borrowers completed at least one request?",
+        "answerhood": "State the direction of the specified comparison, retaining its population, outcome, period, and denominator or operating conditions.",
+        "question_type": "empirical",
+        "parent_id": "Q1",
+        "depends_on": [],
+        "status": "open",
+        "presuppositions": [],
+        "search_topic": "",
+        "scope": {
+          "population": "borrowers at Rill lending desk",
+          "comparison": "",
+          "outcome": "deduplicated borrowers with a completed request",
+          "period": "Period Maple",
+          "relation": "unknown",
+          "magnitude": null,
+          "narrower_than": [],
+          "parent_scope": {}
+        }
+      },
+      {
+        "id": "Q6",
+        "text": "Did on-time item-return share increase?",
+        "answerhood": "State the direction of the specified comparison, retaining its population, outcome, period, and denominator or operating conditions.",
+        "question_type": "empirical",
+        "parent_id": "Q1",
+        "depends_on": [],
+        "status": "open",
+        "presuppositions": [],
+        "search_topic": "",
+        "scope": {
+          "population": "Rill lending desk",
+          "comparison": "Maple versus Cedar",
+          "outcome": "on-time returns divided by all returned items",
+          "period": "Period Cedar and Period Maple",
+          "relation": "unknown",
+          "magnitude": null,
+          "narrower_than": [],
+          "parent_scope": {}
+        }
+      }
+    ],
+    "claims": [
+      {
+        "id": "C1",
+        "text": "The Rill lending desk completed more loan requests in Maple than in Cedar.",
+        "issue_id": "Q2",
+        "kind": "substantive",
+        "contrary_ids": [],
+        "proof_standard": null,
+        "credence": null,
+        "origin": "proposer",
+        "rationale": "",
+        "scope": {
+          "population": "Rill lending desk",
+          "comparison": "Maple versus Cedar",
+          "outcome": "count of completed loan requests",
+          "period": "Period Cedar and Period Maple",
+          "relation": "increases",
+          "magnitude": null,
+          "narrower_than": [],
+          "parent_scope": {}
+        },
+        "target": {
+          "population": "Rill lending desk",
+          "comparator": "Maple versus Cedar",
+          "outcome": "count of completed loan requests",
+          "horizon": "Period Cedar and Period Maple"
+        },
+        "superseded_by": null,
+        "revision_of": null,
+        "created_by_move": "",
+        "created_round": 0,
+        "critique_round": 0,
+        "review_note": "",
+        "answers_issue": true
+      },
+      {
+        "id": "C2",
+        "text": "The Rill lending desk completed a larger share of all submitted requests in Maple than in Cedar.",
+        "issue_id": "Q3",
+        "kind": "substantive",
+        "contrary_ids": [
+          "C3"
+        ],
+        "proof_standard": null,
+        "credence": null,
+        "origin": "proposer",
+        "rationale": "",
+        "scope": {
+          "population": "Rill lending desk",
+          "comparison": "Maple versus Cedar",
+          "outcome": "completed requests divided by all submitted requests",
+          "period": "Period Cedar and Period Maple",
+          "relation": "increases",
+          "magnitude": null,
+          "narrower_than": [],
+          "parent_scope": {}
+        },
+        "target": {
+          "population": "Rill lending desk",
+          "comparator": "Maple versus Cedar",
+          "outcome": "completed requests divided by all submitted requests",
+          "horizon": "Period Cedar and Period Maple"
+        },
+        "superseded_by": null,
+        "revision_of": null,
+        "created_by_move": "",
+        "created_round": 0,
+        "critique_round": 0,
+        "review_note": "",
+        "answers_issue": true
+      },
+      {
+        "id": "C3",
+        "text": "The Rill lending desk completed a smaller share of all submitted requests in Maple than in Cedar.",
+        "issue_id": "Q3",
+        "kind": "substantive",
+        "contrary_ids": [
+          "C2"
+        ],
+        "proof_standard": null,
+        "credence": null,
+        "origin": "proposer",
+        "rationale": "",
+        "scope": {
+          "population": "Rill lending desk",
+          "comparison": "Maple versus Cedar",
+          "outcome": "completed requests divided by all submitted requests",
+          "period": "Period Cedar and Period Maple",
+          "relation": "reduces",
+          "magnitude": null,
+          "narrower_than": [],
+          "parent_scope": {}
+        },
+        "target": {
+          "population": "Rill lending desk",
+          "comparator": "Maple versus Cedar",
+          "outcome": "completed requests divided by all submitted requests",
+          "horizon": "Period Cedar and Period Maple"
+        },
+        "superseded_by": null,
+        "revision_of": null,
+        "created_by_move": "",
+        "created_round": 0,
+        "critique_round": 0,
+        "review_note": "",
+        "answers_issue": true
+      },
+      {
+        "id": "C4",
+        "text": "At least 90% of first-attempt requests at the Rill lending desk were completed in Maple.",
+        "issue_id": "Q4",
+        "kind": "substantive",
+        "contrary_ids": [],
+        "proof_standard": null,
+        "credence": null,
+        "origin": "proposer",
+        "rationale": "",
+        "scope": {
+          "population": "first-attempt requests at Rill lending desk",
+          "comparison": "",
+          "outcome": "completed first-attempt requests divided by all first-attempt requests",
+          "period": "Period Maple",
+          "relation": "is",
+          "magnitude": null,
+          "narrower_than": [],
+          "parent_scope": {}
+        },
+        "target": {
+          "population": "first-attempt requests at Rill lending desk",
+          "comparator": "",
+          "outcome": "completed first-attempt requests divided by all first-attempt requests",
+          "horizon": "Period Maple"
+        },
+        "superseded_by": null,
+        "revision_of": null,
+        "created_by_move": "",
+        "created_round": 0,
+        "critique_round": 0,
+        "review_note": "",
+        "answers_issue": true
+      },
+      {
+        "id": "C5",
+        "text": "Exactly 720 distinct borrowers completed at least one request at the Rill lending desk in Maple.",
+        "issue_id": "Q5",
+        "kind": "substantive",
+        "contrary_ids": [],
+        "proof_standard": null,
+        "credence": null,
+        "origin": "proposer",
+        "rationale": "",
+        "scope": {
+          "population": "borrowers at Rill lending desk",
+          "comparison": "",
+          "outcome": "deduplicated borrowers with a completed request",
+          "period": "Period Maple",
+          "relation": "is",
+          "magnitude": null,
+          "narrower_than": [],
+          "parent_scope": {}
+        },
+        "target": {
+          "population": "borrowers at Rill lending desk",
+          "comparator": "",
+          "outcome": "deduplicated borrowers with a completed request",
+          "horizon": "Period Maple"
+        },
+        "superseded_by": null,
+        "revision_of": null,
+        "created_by_move": "",
+        "created_round": 0,
+        "critique_round": 0,
+        "review_note": "",
+        "answers_issue": true
+      },
+      {
+        "id": "C6",
+        "text": "The share of returned items arriving on time at the Rill lending desk was higher in Maple than in Cedar.",
+        "issue_id": "Q6",
+        "kind": "substantive",
+        "contrary_ids": [],
+        "proof_standard": null,
+        "credence": null,
+        "origin": "proposer",
+        "rationale": "",
+        "scope": {
+          "population": "Rill lending desk",
+          "comparison": "Maple versus Cedar",
+          "outcome": "on-time returns divided by all returned items",
+          "period": "Period Cedar and Period Maple",
+          "relation": "increases",
+          "magnitude": null,
+          "narrower_than": [],
+          "parent_scope": {}
+        },
+        "target": {
+          "population": "Rill lending desk",
+          "comparator": "Maple versus Cedar",
+          "outcome": "on-time returns divided by all returned items",
+          "horizon": "Period Cedar and Period Maple"
+        },
+        "superseded_by": null,
+        "revision_of": null,
+        "created_by_move": "",
+        "created_round": 0,
+        "critique_round": 0,
+        "review_note": "",
+        "answers_issue": true
+      }
+    ],
+    "evidence": [],
+    "sources": [
+      {
+        "id": "S1",
+        "url": "https://example.invalid/inquiry-battery/service",
+        "title": "Rill Lending Desk: Counts, Completion Shares, Borrowers, and Returns",
+        "publisher": "Fictional Rill lending desk",
+        "date": "2026-11-29",
+        "fetched_at": "2026-11-29T12:00:00Z",
+        "kind": "primary",
+        "derived_from": null,
+        "derived_from_note": "",
+        "competence": "",
+        "incentives": "",
+        "text_path": "sources/S1.txt",
+        "query": "",
+        "read_fully": false
+      }
+    ],
+    "arguments": [],
+    "main_issue_id": "Q1"
+  },
+  "tests": [],
+  "reflections": [],
+  "stop_assessments": [],
+  "conclusion": null,
+  "evaluation": null,
+  "notes": [
+    "Synthetic inquiry packet: all organisations, periods, measurements, and records are fictional.",
+    "The gold labels were drafted by AI and have not been human-reviewed."
+  ],
+  "llm_usage": [],
+  "llm_config": {},
+  "counter_drops": [],
+  "claim_reasons": {},
+  "response_dispositions": {},
+  "discharge_attempts": [],
+  "candidates": [],
+  "recall_done": false,
+  "literature_requests_done": []
+}

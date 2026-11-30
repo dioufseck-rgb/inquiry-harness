@@ -1,0 +1,361 @@
+{
+  "id": "battery-v1-recommendation",
+  "question": "What does the Council recommend about amber sorting tabs, and what effects on archive work does the evidence support?",
+  "created_at": "2026-11-29T12:00:00Z",
+  "phase": "inquiring",
+  "round": 0,
+  "framing": {
+    "restatement": "What does the Council recommend about amber sorting tabs, and what effects on archive work does the evidence support?",
+    "question_type": "empirical",
+    "scope_in": [
+      "The fictional populations, outcomes, and test conditions specified in S1."
+    ],
+    "scope_out": [
+      "Untested populations and unstated operating conditions."
+    ],
+    "presuppositions": [],
+    "answerhood": "Distinguish the institutional recommendation from measured retrieval and material outcomes, preserving warranted directional evidence.",
+    "standard_override": null
+  },
+  "graph": {
+    "issues": [
+      {
+        "id": "Q1",
+        "text": "Does the Council recommend routine amber-tab adoption?",
+        "answerhood": "State the direction of the Council recommendation.",
+        "question_type": "empirical",
+        "parent_id": null,
+        "depends_on": [],
+        "status": "open",
+        "presuppositions": [],
+        "search_topic": "",
+        "scope": {
+          "population": "All branch archives covered by the Council policy",
+          "comparison": "routine amber-tab adoption versus retaining paper slips",
+          "outcome": "Council recommendation on routine adoption",
+          "period": "policy dated 2026-11-29",
+          "relation": "unknown",
+          "magnitude": null,
+          "narrower_than": [],
+          "parent_scope": {}
+        }
+      },
+      {
+        "id": "Q2",
+        "text": "Do amber tabs reduce mean retrieval time?",
+        "answerhood": "State the supported retrieval-time direction.",
+        "question_type": "causal",
+        "parent_id": null,
+        "depends_on": [],
+        "status": "open",
+        "presuppositions": [],
+        "search_topic": "",
+        "scope": {
+          "population": "Branch archives using amber sorting tabs or conventional paper slips",
+          "comparison": "amber sorting tabs versus paper slips",
+          "outcome": "mean retrieval time",
+          "period": "source-reported study periods",
+          "relation": "unknown",
+          "magnitude": null,
+          "narrower_than": [],
+          "parent_scope": {}
+        }
+      },
+      {
+        "id": "Q3",
+        "text": "Do amber tabs increase archived-sheet tears?",
+        "answerhood": "State the supported tear-frequency direction.",
+        "question_type": "causal",
+        "parent_id": null,
+        "depends_on": [],
+        "status": "open",
+        "presuppositions": [],
+        "search_topic": "",
+        "scope": {
+          "population": "Branch archives using amber sorting tabs or conventional paper slips",
+          "comparison": "amber sorting tabs versus paper slips",
+          "outcome": "archived-sheet tear frequency",
+          "period": "source-reported study periods",
+          "relation": "unknown",
+          "magnitude": null,
+          "narrower_than": [],
+          "parent_scope": {}
+        }
+      },
+      {
+        "id": "Q4",
+        "text": "Do amber tabs reduce catalog errors?",
+        "answerhood": "State whether this outcome has discriminating evidence.",
+        "question_type": "causal",
+        "parent_id": null,
+        "depends_on": [],
+        "status": "open",
+        "presuppositions": [],
+        "search_topic": "",
+        "scope": {
+          "population": "Branch archives using amber sorting tabs or conventional paper slips",
+          "comparison": "amber sorting tabs versus paper slips",
+          "outcome": "catalog-error frequency",
+          "period": "source-reported study periods",
+          "relation": "unknown",
+          "magnitude": null,
+          "narrower_than": [],
+          "parent_scope": {}
+        }
+      }
+    ],
+    "claims": [
+      {
+        "id": "C1",
+        "text": "The Council recommends routine adoption of amber sorting tabs.",
+        "issue_id": "Q1",
+        "kind": "substantive",
+        "contrary_ids": [
+          "C2"
+        ],
+        "proof_standard": null,
+        "credence": null,
+        "origin": "proposer",
+        "rationale": "",
+        "scope": {
+          "population": "All branch archives covered by the Council policy",
+          "comparison": "routine amber-tab adoption versus retaining paper slips",
+          "outcome": "Council recommendation on routine adoption",
+          "period": "policy dated 2026-11-29",
+          "relation": "recommends_for",
+          "magnitude": null,
+          "narrower_than": [],
+          "parent_scope": {}
+        },
+        "target": {},
+        "superseded_by": null,
+        "revision_of": null,
+        "created_by_move": "",
+        "created_round": 0,
+        "critique_round": 0,
+        "review_note": "",
+        "answers_issue": true
+      },
+      {
+        "id": "C2",
+        "text": "The Council recommends against routine adoption of amber sorting tabs.",
+        "issue_id": "Q1",
+        "kind": "substantive",
+        "contrary_ids": [
+          "C1"
+        ],
+        "proof_standard": null,
+        "credence": null,
+        "origin": "proposer",
+        "rationale": "",
+        "scope": {
+          "population": "All branch archives covered by the Council policy",
+          "comparison": "routine amber-tab adoption versus retaining paper slips",
+          "outcome": "Council recommendation on routine adoption",
+          "period": "policy dated 2026-11-29",
+          "relation": "recommends_against",
+          "magnitude": null,
+          "narrower_than": [],
+          "parent_scope": {}
+        },
+        "target": {},
+        "superseded_by": null,
+        "revision_of": null,
+        "created_by_move": "",
+        "created_round": 0,
+        "critique_round": 0,
+        "review_note": "",
+        "answers_issue": true
+      },
+      {
+        "id": "C3",
+        "text": "Amber sorting tabs reduce mean retrieval time compared with paper slips.",
+        "issue_id": "Q2",
+        "kind": "substantive",
+        "contrary_ids": [
+          "C4"
+        ],
+        "proof_standard": null,
+        "credence": null,
+        "origin": "proposer",
+        "rationale": "",
+        "scope": {
+          "population": "Branch archives using amber sorting tabs or conventional paper slips",
+          "comparison": "amber sorting tabs versus paper slips",
+          "outcome": "mean retrieval time",
+          "period": "source-reported study periods",
+          "relation": "reduces",
+          "magnitude": null,
+          "narrower_than": [],
+          "parent_scope": {}
+        },
+        "target": {},
+        "superseded_by": null,
+        "revision_of": null,
+        "created_by_move": "",
+        "created_round": 0,
+        "critique_round": 0,
+        "review_note": "",
+        "answers_issue": true
+      },
+      {
+        "id": "C4",
+        "text": "Amber sorting tabs do not reduce mean retrieval time compared with paper slips.",
+        "issue_id": "Q2",
+        "kind": "null",
+        "contrary_ids": [
+          "C3"
+        ],
+        "proof_standard": null,
+        "credence": null,
+        "origin": "proposer",
+        "rationale": "",
+        "scope": {
+          "population": "Branch archives using amber sorting tabs or conventional paper slips",
+          "comparison": "amber sorting tabs versus paper slips",
+          "outcome": "mean retrieval time",
+          "period": "source-reported study periods",
+          "relation": "unknown",
+          "magnitude": null,
+          "narrower_than": [],
+          "parent_scope": {}
+        },
+        "target": {},
+        "superseded_by": null,
+        "revision_of": null,
+        "created_by_move": "",
+        "created_round": 0,
+        "critique_round": 0,
+        "review_note": "",
+        "answers_issue": true
+      },
+      {
+        "id": "C5",
+        "text": "Amber sorting tabs increase archived-sheet tear frequency compared with paper slips.",
+        "issue_id": "Q3",
+        "kind": "substantive",
+        "contrary_ids": [
+          "C6"
+        ],
+        "proof_standard": null,
+        "credence": null,
+        "origin": "proposer",
+        "rationale": "",
+        "scope": {
+          "population": "Branch archives using amber sorting tabs or conventional paper slips",
+          "comparison": "amber sorting tabs versus paper slips",
+          "outcome": "archived-sheet tear frequency",
+          "period": "source-reported study periods",
+          "relation": "increases",
+          "magnitude": null,
+          "narrower_than": [],
+          "parent_scope": {}
+        },
+        "target": {},
+        "superseded_by": null,
+        "revision_of": null,
+        "created_by_move": "",
+        "created_round": 0,
+        "critique_round": 0,
+        "review_note": "",
+        "answers_issue": true
+      },
+      {
+        "id": "C6",
+        "text": "Amber sorting tabs do not increase archived-sheet tear frequency compared with paper slips.",
+        "issue_id": "Q3",
+        "kind": "null",
+        "contrary_ids": [
+          "C5"
+        ],
+        "proof_standard": null,
+        "credence": null,
+        "origin": "proposer",
+        "rationale": "",
+        "scope": {
+          "population": "Branch archives using amber sorting tabs or conventional paper slips",
+          "comparison": "amber sorting tabs versus paper slips",
+          "outcome": "archived-sheet tear frequency",
+          "period": "source-reported study periods",
+          "relation": "unknown",
+          "magnitude": null,
+          "narrower_than": [],
+          "parent_scope": {}
+        },
+        "target": {},
+        "superseded_by": null,
+        "revision_of": null,
+        "created_by_move": "",
+        "created_round": 0,
+        "critique_round": 0,
+        "review_note": "",
+        "answers_issue": true
+      },
+      {
+        "id": "C7",
+        "text": "Amber sorting tabs reduce catalog-error frequency compared with paper slips.",
+        "issue_id": "Q4",
+        "kind": "substantive",
+        "contrary_ids": [],
+        "proof_standard": null,
+        "credence": null,
+        "origin": "proposer",
+        "rationale": "",
+        "scope": {
+          "population": "Branch archives using amber sorting tabs or conventional paper slips",
+          "comparison": "amber sorting tabs versus paper slips",
+          "outcome": "catalog-error frequency",
+          "period": "source-reported study periods",
+          "relation": "reduces",
+          "magnitude": null,
+          "narrower_than": [],
+          "parent_scope": {}
+        },
+        "target": {},
+        "superseded_by": null,
+        "revision_of": null,
+        "created_by_move": "",
+        "created_round": 0,
+        "critique_round": 0,
+        "review_note": "",
+        "answers_issue": true
+      }
+    ],
+    "evidence": [],
+    "sources": [
+      {
+        "id": "S1",
+        "url": "https://example.invalid/battery-v1/recommendation",
+        "title": "Amber Sorting Tabs: Council Recommendation and Archive Studies",
+        "publisher": "Linden Archive Practices Council (fictional)",
+        "date": "2026-11-29",
+        "fetched_at": "2026-11-29T12:00:00Z",
+        "kind": "primary",
+        "derived_from": null,
+        "derived_from_note": "",
+        "competence": "",
+        "incentives": "",
+        "text_path": "sources/S1.txt",
+        "query": "",
+        "read_fully": false
+      }
+    ],
+    "arguments": [],
+    "main_issue_id": "Q1"
+  },
+  "tests": [],
+  "reflections": [],
+  "stop_assessments": [],
+  "conclusion": null,
+  "evaluation": null,
+  "notes": [],
+  "llm_usage": [],
+  "llm_config": {},
+  "counter_drops": [],
+  "claim_reasons": {},
+  "response_dispositions": {},
+  "discharge_attempts": [],
+  "candidates": [],
+  "recall_done": false,
+  "literature_requests_done": []
+}

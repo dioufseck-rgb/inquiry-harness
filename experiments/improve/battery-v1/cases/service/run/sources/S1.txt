@@ -1,0 +1,15 @@
+Rill lending desk: Period Cedar and Period Maple operating extract. Synthetic exercise; the desk, periods, records, and all quantities are fictional.
+
+The extract covers two equally long reporting periods. A submitted request is one loan form, and the completion indicator records whether that form was fulfilled during its reporting period. A borrower may submit several forms. First-attempt status belongs to a form, not a person, and identifies forms fulfilled or declined without a prior retry. The item-return register concerns items previously lent and is maintained separately from the request register.
+
+Completed loan requests increased from 600 in Cedar to 720 in Maple.
+
+Among all submitted requests, the completion share fell from 80% of 750 submissions in Cedar to 72% of 1,000 submissions in Maple.
+
+In Maple, 540 of 600 first-attempt requests were completed, a completion share of 90%.
+
+The deduplicated register lists 560 distinct borrowers with at least one completed request in Maple.
+
+On-time item returns fell from 94% of 500 returns in Cedar to 89% of 700 returns in Maple.
+
+The all-submission denominator includes both first-attempt forms and forms that followed a retry. The unique-borrower register removes repeated identifiers before counting people; the request tables do not perform that deduplication. Return percentages use returned items as their denominator, including items borrowed in an earlier period. The summary contains no rule identifying an item return with a request completed during the same period. The reporting definitions remained fixed across Cedar and Maple, allowing direct comparisons within each named measure. Readers should preserve those definitions when deciding whether the operation handled a larger volume, a larger proportion, or more distinct people.

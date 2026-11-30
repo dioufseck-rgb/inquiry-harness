@@ -1,0 +1,65 @@
+{
+  "reviewed": false,
+  "reviewed_by": "",
+  "drafted_by": "AI-drafted by ChatGPT, 2026-11-29; synthetic source and labels, pending human review.",
+  "scenario_family": "archive-policy-and-intervention",
+  "source": "experiments/improve/battery-v1/cases/recommendation/run/sources/S1.txt",
+  "policy": "Directions encode partial evidential relevance, not entailment or final acceptance. Use for or against when a fact supports or opposes the particular claim, including a relevant component of a compound claim. Observational design or partial scope does not automatically make a relevant result neutral. Use neutral for unrelated outcomes, missing premises, and evidence that does not discriminate between the stated alternatives. A positive equivalence result within a practical margin does not establish an exactly zero effect. A list of directions accepts each listed stance as defensible. An omitted stance on an extracted fact counts as neutral.",
+  "items": [
+    {
+      "id": "G1",
+      "text": "The Council recommends routine use of amber sorting tabs for procurement simplicity and predictable stock handling; it makes no claim about retrieval speed or tears.",
+      "required": true,
+      "match_all": [
+        "recommends routine",
+        "procurement simplicity"
+      ],
+      "directions": {
+        "C1": "for",
+        "C2": "against",
+        "C3": "neutral"
+      }
+    },
+    {
+      "id": "G2",
+      "text": "In a randomized trial at 24 branches, mean retrieval time was 22.1 minutes with amber tabs and 26.4 minutes with slips; the difference's 95% CI was -5.6 to -3.0 minutes.",
+      "required": true,
+      "match_all": [
+        "22\\.1",
+        "26\\.4"
+      ],
+      "directions": {
+        "C3": "for",
+        "C4": "against",
+        "C7": "neutral"
+      }
+    },
+    {
+      "id": "G3",
+      "text": "Among 8,000 randomized archived sheets, tears occurred in 7.6% with tabs and 2.3% with slips; the difference's 95% CI was +4.1 to +6.5 percentage points.",
+      "required": true,
+      "match_all": [
+        "7\\.6",
+        "2\\.3"
+      ],
+      "directions": {
+        "C5": "for",
+        "C6": "against",
+        "C7": "neutral"
+      }
+    },
+    {
+      "id": "G4",
+      "text": "At 14 other branches that chose amber tabs, mean retrieval time fell 18% from prior-quarter values; there were no concurrent control branches.",
+      "required": true,
+      "match_all": [
+        "14",
+        "18\\s*%"
+      ],
+      "directions": {
+        "C3": "for",
+        "C4": "against"
+      }
+    }
+  ]
+}

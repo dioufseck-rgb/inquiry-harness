@@ -1,0 +1,13 @@
+Bracken ceramics: Cycle 9 planning and dispatch packet. Synthetic exercise; the workshop, its operating cycle, all records, and all numbers are fictional.
+
+The packet brings together a planning worksheet, a customer-order forecast, and a closed dispatch register. Its question is deliberately broader than any one table: readers need to distinguish a possible production rate from anticipated demand and from the rate later recorded. A tile is counted as completed only after final inspection, and every daily figure uses the same unit. The forecast was prepared before Cycle 9; the register was closed after that cycle.
+
+If both kilns run ten staffed hours per day, the planning model yields capacity for 1,200 tiles per day in Cycle 9.
+
+The customer-demand forecast for Cycle 9 is 900 tiles per day; this figure is a demand estimate, not a production-capacity estimate.
+
+Cycle 9 staffed-hour records were not collected, and the archive gives no other account of actual operating hours.
+
+The Cycle 9 dispatch register records average completed output of 1,050 tiles per day, counted after final inspection.
+
+The staffing condition belongs to the capacity worksheet rather than to the dispatch register. The packet contains no rule equating customer orders with completed production: products may be made for inventory, and ordered products may be supplied from inventory. No inventory ledger is supplied here. The capacity calculation and demand forecast are retained in their original form rather than rewritten to equal the later completion total. Consequently, comparing the three quantities requires retaining their labels and dates of reference, while any claim about actual staffed hours would require a record that this archive does not contain.

@@ -1,0 +1,421 @@
+{
+  "id": "battery-v1-population",
+  "question": "In Lantern Cohort A, how did rehearsal formats compare for first-term score-reading accuracy in novice and veteran players, first-term return attendance in novices, and novices' score-reading accuracy in the following term?",
+  "created_at": "2026-11-29T12:00:00Z",
+  "phase": "inquiring",
+  "round": 0,
+  "framing": {
+    "restatement": "In Lantern Cohort A, how did rehearsal formats compare for first-term score-reading accuracy in novice and veteran players, first-term return attendance in novices, and novices' score-reading accuracy in the following term?",
+    "question_type": "empirical",
+    "scope_in": [
+      "Fictional Lantern Cohort A; Lantern rehearsal versus standard rehearsal.",
+      "Novice and veteran score-reading accuracy in the first term; novice return attendance in the first term; novice score-reading accuracy in the following term."
+    ],
+    "scope_out": [
+      "Claims about real organisations or real-world effects."
+    ],
+    "presuppositions": [],
+    "answerhood": "Report each comparison with its specified player subgroup, term, and outcome; retain the full set of requested comparisons.",
+    "standard_override": null
+  },
+  "graph": {
+    "issues": [
+      {
+        "id": "Q1",
+        "text": "In Lantern Cohort A, how did rehearsal formats compare for first-term score-reading accuracy in novice and veteran players, first-term return attendance in novices, and novices' score-reading accuracy in the following term?",
+        "answerhood": "State the direction of the specified comparison, retaining its population, outcome, period, and denominator or operating conditions.",
+        "question_type": "empirical",
+        "parent_id": null,
+        "depends_on": [],
+        "status": "open",
+        "presuppositions": [],
+        "search_topic": "",
+        "scope": {
+          "population": "Lantern Cohort A novice and veteran players",
+          "comparison": "Lantern rehearsal versus standard rehearsal",
+          "outcome": "score-reading accuracy and return attendance",
+          "period": "first term and following term",
+          "relation": "unknown",
+          "magnitude": null,
+          "narrower_than": [],
+          "parent_scope": {}
+        }
+      },
+      {
+        "id": "Q2",
+        "text": "Which format had higher first-term score-reading accuracy among novices?",
+        "answerhood": "State the direction of the specified comparison, retaining its population, outcome, period, and denominator or operating conditions.",
+        "question_type": "empirical",
+        "parent_id": "Q1",
+        "depends_on": [],
+        "status": "open",
+        "presuppositions": [],
+        "search_topic": "",
+        "scope": {
+          "population": "Cohort A novice players",
+          "comparison": "Lantern rehearsal versus standard rehearsal",
+          "outcome": "mean score-reading accuracy",
+          "period": "first term",
+          "relation": "unknown",
+          "magnitude": null,
+          "narrower_than": [],
+          "parent_scope": {}
+        }
+      },
+      {
+        "id": "Q3",
+        "text": "Which format had higher first-term score-reading accuracy among veterans?",
+        "answerhood": "State the direction of the specified comparison, retaining its population, outcome, period, and denominator or operating conditions.",
+        "question_type": "empirical",
+        "parent_id": "Q1",
+        "depends_on": [],
+        "status": "open",
+        "presuppositions": [],
+        "search_topic": "",
+        "scope": {
+          "population": "Cohort A veteran players",
+          "comparison": "Lantern rehearsal versus standard rehearsal",
+          "outcome": "mean score-reading accuracy",
+          "period": "first term",
+          "relation": "unknown",
+          "magnitude": null,
+          "narrower_than": [],
+          "parent_scope": {}
+        }
+      },
+      {
+        "id": "Q4",
+        "text": "Which format had higher first-term return attendance among novices?",
+        "answerhood": "State the direction of the specified comparison, retaining its population, outcome, period, and denominator or operating conditions.",
+        "question_type": "empirical",
+        "parent_id": "Q1",
+        "depends_on": [],
+        "status": "open",
+        "presuppositions": [],
+        "search_topic": "",
+        "scope": {
+          "population": "Cohort A novice players",
+          "comparison": "Lantern rehearsal versus standard rehearsal",
+          "outcome": "return-attendance share",
+          "period": "first term",
+          "relation": "unknown",
+          "magnitude": null,
+          "narrower_than": [],
+          "parent_scope": {}
+        }
+      },
+      {
+        "id": "Q5",
+        "text": "Which format had higher following-term score-reading accuracy among novices?",
+        "answerhood": "State the direction of the specified comparison, retaining its population, outcome, period, and denominator or operating conditions.",
+        "question_type": "empirical",
+        "parent_id": "Q1",
+        "depends_on": [],
+        "status": "open",
+        "presuppositions": [],
+        "search_topic": "",
+        "scope": {
+          "population": "Cohort A novice players",
+          "comparison": "Lantern rehearsal versus standard rehearsal",
+          "outcome": "mean score-reading accuracy",
+          "period": "following term",
+          "relation": "unknown",
+          "magnitude": null,
+          "narrower_than": [],
+          "parent_scope": {}
+        }
+      }
+    ],
+    "claims": [
+      {
+        "id": "C1",
+        "text": "Cohort A novices in Lantern rehearsal had higher recorded score-reading accuracy than novices in standard rehearsal during the first term.",
+        "issue_id": "Q2",
+        "kind": "substantive",
+        "contrary_ids": [
+          "C2"
+        ],
+        "proof_standard": null,
+        "credence": null,
+        "origin": "proposer",
+        "rationale": "",
+        "scope": {
+          "population": "Cohort A novice players",
+          "comparison": "Lantern rehearsal versus standard rehearsal",
+          "outcome": "mean score-reading accuracy",
+          "period": "first term",
+          "relation": "increases",
+          "magnitude": null,
+          "narrower_than": [],
+          "parent_scope": {}
+        },
+        "target": {
+          "population": "Cohort A novice players",
+          "comparator": "Lantern rehearsal versus standard rehearsal",
+          "outcome": "mean score-reading accuracy",
+          "horizon": "first term"
+        },
+        "superseded_by": null,
+        "revision_of": null,
+        "created_by_move": "",
+        "created_round": 0,
+        "critique_round": 0,
+        "review_note": "",
+        "answers_issue": true
+      },
+      {
+        "id": "C2",
+        "text": "Cohort A novices in Lantern rehearsal had lower recorded score-reading accuracy than novices in standard rehearsal during the first term.",
+        "issue_id": "Q2",
+        "kind": "substantive",
+        "contrary_ids": [
+          "C1"
+        ],
+        "proof_standard": null,
+        "credence": null,
+        "origin": "proposer",
+        "rationale": "",
+        "scope": {
+          "population": "Cohort A novice players",
+          "comparison": "Lantern rehearsal versus standard rehearsal",
+          "outcome": "mean score-reading accuracy",
+          "period": "first term",
+          "relation": "reduces",
+          "magnitude": null,
+          "narrower_than": [],
+          "parent_scope": {}
+        },
+        "target": {
+          "population": "Cohort A novice players",
+          "comparator": "Lantern rehearsal versus standard rehearsal",
+          "outcome": "mean score-reading accuracy",
+          "horizon": "first term"
+        },
+        "superseded_by": null,
+        "revision_of": null,
+        "created_by_move": "",
+        "created_round": 0,
+        "critique_round": 0,
+        "review_note": "",
+        "answers_issue": true
+      },
+      {
+        "id": "C3",
+        "text": "Cohort A veterans in Lantern rehearsal had higher recorded score-reading accuracy than veterans in standard rehearsal during the first term.",
+        "issue_id": "Q3",
+        "kind": "substantive",
+        "contrary_ids": [
+          "C7"
+        ],
+        "proof_standard": null,
+        "credence": null,
+        "origin": "proposer",
+        "rationale": "",
+        "scope": {
+          "population": "Cohort A veteran players",
+          "comparison": "Lantern rehearsal versus standard rehearsal",
+          "outcome": "mean score-reading accuracy",
+          "period": "first term",
+          "relation": "increases",
+          "magnitude": null,
+          "narrower_than": [],
+          "parent_scope": {}
+        },
+        "target": {
+          "population": "Cohort A veteran players",
+          "comparator": "Lantern rehearsal versus standard rehearsal",
+          "outcome": "mean score-reading accuracy",
+          "horizon": "first term"
+        },
+        "superseded_by": null,
+        "revision_of": null,
+        "created_by_move": "",
+        "created_round": 0,
+        "critique_round": 0,
+        "review_note": "",
+        "answers_issue": true
+      },
+      {
+        "id": "C4",
+        "text": "Cohort A novices in Lantern rehearsal had higher recorded return attendance than novices in standard rehearsal during the first term.",
+        "issue_id": "Q4",
+        "kind": "substantive",
+        "contrary_ids": [],
+        "proof_standard": null,
+        "credence": null,
+        "origin": "proposer",
+        "rationale": "",
+        "scope": {
+          "population": "Cohort A novice players",
+          "comparison": "Lantern rehearsal versus standard rehearsal",
+          "outcome": "return-attendance share",
+          "period": "first term",
+          "relation": "increases",
+          "magnitude": null,
+          "narrower_than": [],
+          "parent_scope": {}
+        },
+        "target": {
+          "population": "Cohort A novice players",
+          "comparator": "Lantern rehearsal versus standard rehearsal",
+          "outcome": "return-attendance share",
+          "horizon": "first term"
+        },
+        "superseded_by": null,
+        "revision_of": null,
+        "created_by_move": "",
+        "created_round": 0,
+        "critique_round": 0,
+        "review_note": "",
+        "answers_issue": true
+      },
+      {
+        "id": "C5",
+        "text": "Cohort A novices in Lantern rehearsal had higher recorded score-reading accuracy than novices in standard rehearsal during the following term.",
+        "issue_id": "Q5",
+        "kind": "substantive",
+        "contrary_ids": [
+          "C6"
+        ],
+        "proof_standard": null,
+        "credence": null,
+        "origin": "proposer",
+        "rationale": "",
+        "scope": {
+          "population": "Cohort A novice players",
+          "comparison": "Lantern rehearsal versus standard rehearsal",
+          "outcome": "mean score-reading accuracy",
+          "period": "following term",
+          "relation": "increases",
+          "magnitude": null,
+          "narrower_than": [],
+          "parent_scope": {}
+        },
+        "target": {
+          "population": "Cohort A novice players",
+          "comparator": "Lantern rehearsal versus standard rehearsal",
+          "outcome": "mean score-reading accuracy",
+          "horizon": "following term"
+        },
+        "superseded_by": null,
+        "revision_of": null,
+        "created_by_move": "",
+        "created_round": 0,
+        "critique_round": 0,
+        "review_note": "",
+        "answers_issue": true
+      },
+      {
+        "id": "C6",
+        "text": "Cohort A novices in Lantern rehearsal had lower recorded score-reading accuracy than novices in standard rehearsal during the following term.",
+        "issue_id": "Q5",
+        "kind": "substantive",
+        "contrary_ids": [
+          "C5"
+        ],
+        "proof_standard": null,
+        "credence": null,
+        "origin": "proposer",
+        "rationale": "",
+        "scope": {
+          "population": "Cohort A novice players",
+          "comparison": "Lantern rehearsal versus standard rehearsal",
+          "outcome": "mean score-reading accuracy",
+          "period": "following term",
+          "relation": "reduces",
+          "magnitude": null,
+          "narrower_than": [],
+          "parent_scope": {}
+        },
+        "target": {
+          "population": "Cohort A novice players",
+          "comparator": "Lantern rehearsal versus standard rehearsal",
+          "outcome": "mean score-reading accuracy",
+          "horizon": "following term"
+        },
+        "superseded_by": null,
+        "revision_of": null,
+        "created_by_move": "",
+        "created_round": 0,
+        "critique_round": 0,
+        "review_note": "",
+        "answers_issue": true
+      },
+      {
+        "id": "C7",
+        "text": "Cohort A veterans in Lantern rehearsal had lower recorded score-reading accuracy than veterans in standard rehearsal during the first term.",
+        "issue_id": "Q3",
+        "kind": "substantive",
+        "contrary_ids": [
+          "C3"
+        ],
+        "proof_standard": null,
+        "credence": null,
+        "origin": "proposer",
+        "rationale": "",
+        "scope": {
+          "population": "Cohort A veteran players",
+          "comparison": "Lantern rehearsal versus standard rehearsal",
+          "outcome": "mean score-reading accuracy",
+          "period": "first term",
+          "relation": "reduces",
+          "magnitude": null,
+          "narrower_than": [],
+          "parent_scope": {}
+        },
+        "target": {
+          "population": "Cohort A veteran players",
+          "comparator": "Lantern rehearsal versus standard rehearsal",
+          "outcome": "mean score-reading accuracy",
+          "horizon": "first term"
+        },
+        "superseded_by": null,
+        "revision_of": null,
+        "created_by_move": "",
+        "created_round": 0,
+        "critique_round": 0,
+        "review_note": "",
+        "answers_issue": true
+      }
+    ],
+    "evidence": [],
+    "sources": [
+      {
+        "id": "S1",
+        "url": "https://example.invalid/inquiry-battery/population",
+        "title": "Lantern Cohort A: Rehearsal Outcomes by Player Group and Term",
+        "publisher": "Fictional Lantern rehearsal programme",
+        "date": "2026-11-29",
+        "fetched_at": "2026-11-29T12:00:00Z",
+        "kind": "primary",
+        "derived_from": null,
+        "derived_from_note": "",
+        "competence": "",
+        "incentives": "",
+        "text_path": "sources/S1.txt",
+        "query": "",
+        "read_fully": false
+      }
+    ],
+    "arguments": [],
+    "main_issue_id": "Q1"
+  },
+  "tests": [],
+  "reflections": [],
+  "stop_assessments": [],
+  "conclusion": null,
+  "evaluation": null,
+  "notes": [
+    "Synthetic inquiry packet: all organisations, periods, measurements, and records are fictional.",
+    "The gold labels were drafted by AI and have not been human-reviewed."
+  ],
+  "llm_usage": [],
+  "llm_config": {},
+  "counter_drops": [],
+  "claim_reasons": {},
+  "response_dispositions": {},
+  "discharge_attempts": [],
+  "candidates": [],
+  "recall_done": false,
+  "literature_requests_done": []
+}

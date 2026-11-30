@@ -1,0 +1,18 @@
+{
+  "id": "battery-v1-measurement",
+  "move": "appraise",
+  "scorer": "appraise_directions",
+  "split": "validate",
+  "run": "experiments/improve/battery-v1/cases/measurement/run",
+  "source": "S1",
+  "gold": "experiments/improve/battery-v1/cases/measurement/gold.json",
+  "banned_terms": [
+    "Tern",
+    "tool librar*",
+    "late return*",
+    "help.desk",
+    "crate*",
+    "serious.damage"
+  ],
+  "notes": "Synthetic VALIDATE case. Scenario family: tool-library measurement comparability. A changed window can be normalized when its duration is known; missing severity breakdowns or conversion units leave direction unresolved. Gold is AI-drafted and unreviewed."
+}
