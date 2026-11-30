@@ -218,8 +218,10 @@ The complete experiment bundle contains:
   summary, per-case scores and all baseline prompt/reply/graph records.
 - `battery-v1-001-continuations/`: final measurement appraisals, six bounded
   continuations, narrative rubric review and detailed confidence/citation notes.
-- `inputs/`: exact files named by the frozen input manifest.
-- This report and `battery-results.json` with per-case totals and residual pairs.
+- `input-manifest.json`: hashes tying the frozen sources, labels and code to
+  the published input commit; those committed files remain available in GitHub.
+- `battery-results.json` with per-case totals and residual pairs, and a bundle
+  index linking to this report and the exact committed inputs.
 
 The source packets, protocol, audit script and continuation implementation are
 committed on the existing `codex/improve-loop` branch in PR #2. The ignored run
