@@ -1,5 +1,8 @@
 # Inquiry battery v1
 
+The first live run is complete; see [observed results](RESULTS.md) for the
+unchanged baseline, held-out appraisal weaknesses and final-inquiry diagnostics.
+
 Eight short, synthetic inquiry packets test whether one shared **Appraise**
 instruction can improve across different evidence structures. This stays within
 the inquiry harness. The model may edit only the Appraise instruction; the
