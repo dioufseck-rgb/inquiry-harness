@@ -1,0 +1,27 @@
+Amber Sorting Tabs: Council Recommendation and Archive Studies
+
+Linden Archive Practices Council (fictional)
+
+Purpose and setting
+
+This synthetic report concerns branch archives using amber sorting tabs or conventional paper slips. The Council is a policy body; independent archive laboratories conducted the experiments below. The policy concerns routine procurement across branches. The experiments concern the stated workflows. Retrieval time, torn sheets, and catalog errors were separate outcomes, and no common net-benefit index was specified.
+
+Recommendation
+
+The Council recommends routine use of amber sorting tabs for procurement simplicity and predictable stock handling; it makes no claim about retrieval speed or tears.
+
+Controlled retrieval study
+
+In a randomized trial at 24 branches, mean retrieval time was 22.1 minutes with amber tabs and 26.4 minutes with slips; the difference's 95% CI was -5.6 to -3.0 minutes.
+
+Controlled material study
+
+Among 8,000 randomized archived sheets, tears occurred in 7.6% with tabs and 2.3% with slips; the difference's 95% CI was +4.1 to +6.5 percentage points.
+
+Routine branch logs
+
+At 14 other branches that chose amber tabs, mean retrieval time fell 18% from prior-quarter values; there were no concurrent control branches.
+
+Methods and coverage
+
+The randomized experiments used separate materials and personnel. The branch-log series was independent of both trials. Its managers chose when to adopt tabs, and staffing changes were not controlled. Laboratory observers used the same retrieval endpoint in both workflow groups. Catalog errors were not measured in any study. The procurement recommendation was issued after the studies but did not reinterpret their numerical results.

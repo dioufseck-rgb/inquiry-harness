@@ -1,0 +1,383 @@
+{
+  "id": "battery-v1-capacity",
+  "question": "What does the Bracken Cycle 9 packet establish about conditional kiln capacity, forecast tile demand, fulfilment of operating assumptions, and actual completed output?",
+  "created_at": "2026-11-29T12:00:00Z",
+  "phase": "inquiring",
+  "round": 0,
+  "framing": {
+    "restatement": "What does the Bracken Cycle 9 packet establish about conditional kiln capacity, forecast tile demand, fulfilment of operating assumptions, and actual completed output?",
+    "question_type": "empirical",
+    "scope_in": [
+      "Fictional Bracken ceramics; Cycle 9; tiles per operating day.",
+      "Capacity under a stated staffing condition, customer-demand forecast, actual staffed hours, and recorded completions."
+    ],
+    "scope_out": [
+      "Claims about real organisations or real-world effects."
+    ],
+    "presuppositions": [],
+    "answerhood": "Keep the conditional capacity estimate, demand forecast, missing operating-hours record, and actual completed output distinct.",
+    "standard_override": null
+  },
+  "graph": {
+    "issues": [
+      {
+        "id": "Q1",
+        "text": "What does the Bracken Cycle 9 packet establish about conditional kiln capacity, forecast tile demand, fulfilment of operating assumptions, and actual completed output?",
+        "answerhood": "State the direction of the specified comparison, retaining its population, outcome, period, and denominator or operating conditions.",
+        "question_type": "empirical",
+        "parent_id": null,
+        "depends_on": [],
+        "status": "open",
+        "presuppositions": [],
+        "search_topic": "",
+        "scope": {
+          "population": "Bracken ceramics",
+          "comparison": "",
+          "outcome": "conditional capacity, forecast demand, operating hours, and completed output",
+          "period": "Cycle 9",
+          "relation": "unknown",
+          "magnitude": null,
+          "narrower_than": [],
+          "parent_scope": {}
+        }
+      },
+      {
+        "id": "Q2",
+        "text": "What daily capacity does the model give if both kilns run ten staffed hours?",
+        "answerhood": "State the direction of the specified comparison, retaining its population, outcome, period, and denominator or operating conditions.",
+        "question_type": "predictive",
+        "parent_id": "Q1",
+        "depends_on": [],
+        "status": "open",
+        "presuppositions": [],
+        "search_topic": "",
+        "scope": {
+          "population": "Bracken ceramics",
+          "comparison": "stated staffing condition",
+          "outcome": "modelled daily tile capacity under both kilns running ten staffed hours",
+          "period": "Cycle 9",
+          "relation": "unknown",
+          "magnitude": null,
+          "narrower_than": [],
+          "parent_scope": {}
+        }
+      },
+      {
+        "id": "Q3",
+        "text": "What daily customer demand is forecast?",
+        "answerhood": "State the direction of the specified comparison, retaining its population, outcome, period, and denominator or operating conditions.",
+        "question_type": "predictive",
+        "parent_id": "Q1",
+        "depends_on": [],
+        "status": "open",
+        "presuppositions": [],
+        "search_topic": "",
+        "scope": {
+          "population": "Bracken ceramics",
+          "comparison": "",
+          "outcome": "forecast customer tile demand per day",
+          "period": "Cycle 9",
+          "relation": "unknown",
+          "magnitude": null,
+          "narrower_than": [],
+          "parent_scope": {}
+        }
+      },
+      {
+        "id": "Q4",
+        "text": "Did both kilns actually run ten staffed hours each day?",
+        "answerhood": "State the direction of the specified comparison, retaining its population, outcome, period, and denominator or operating conditions.",
+        "question_type": "empirical",
+        "parent_id": "Q1",
+        "depends_on": [],
+        "status": "open",
+        "presuppositions": [],
+        "search_topic": "",
+        "scope": {
+          "population": "Bracken ceramics",
+          "comparison": "ten staffed hours per kiln each day",
+          "outcome": "actual staffed hours for both kilns",
+          "period": "Cycle 9",
+          "relation": "unknown",
+          "magnitude": null,
+          "narrower_than": [],
+          "parent_scope": {}
+        }
+      },
+      {
+        "id": "Q5",
+        "text": "What daily completed output does the dispatch register record?",
+        "answerhood": "State the direction of the specified comparison, retaining its population, outcome, period, and denominator or operating conditions.",
+        "question_type": "empirical",
+        "parent_id": "Q1",
+        "depends_on": [],
+        "status": "open",
+        "presuppositions": [],
+        "search_topic": "",
+        "scope": {
+          "population": "Bracken ceramics",
+          "comparison": "",
+          "outcome": "recorded completed tiles per day",
+          "period": "Cycle 9",
+          "relation": "unknown",
+          "magnitude": null,
+          "narrower_than": [],
+          "parent_scope": {}
+        }
+      }
+    ],
+    "claims": [
+      {
+        "id": "C1",
+        "text": "If both Bracken kilns run ten staffed hours per day, the planning model gives Cycle 9 capacity of 1,200 tiles per day.",
+        "issue_id": "Q2",
+        "kind": "substantive",
+        "contrary_ids": [
+          "C2"
+        ],
+        "proof_standard": null,
+        "credence": null,
+        "origin": "proposer",
+        "rationale": "",
+        "scope": {
+          "population": "Bracken ceramics",
+          "comparison": "stated staffing condition",
+          "outcome": "modelled daily tile capacity under both kilns running ten staffed hours",
+          "period": "Cycle 9",
+          "relation": "is",
+          "magnitude": null,
+          "narrower_than": [],
+          "parent_scope": {}
+        },
+        "target": {
+          "population": "Bracken ceramics",
+          "comparator": "stated staffing condition",
+          "outcome": "modelled daily tile capacity under both kilns running ten staffed hours",
+          "horizon": "Cycle 9"
+        },
+        "superseded_by": null,
+        "revision_of": null,
+        "created_by_move": "",
+        "created_round": 0,
+        "critique_round": 0,
+        "review_note": "",
+        "answers_issue": true
+      },
+      {
+        "id": "C2",
+        "text": "If both Bracken kilns run ten staffed hours per day, the planning model gives Cycle 9 capacity below 1,100 tiles per day.",
+        "issue_id": "Q2",
+        "kind": "substantive",
+        "contrary_ids": [
+          "C1"
+        ],
+        "proof_standard": null,
+        "credence": null,
+        "origin": "proposer",
+        "rationale": "",
+        "scope": {
+          "population": "Bracken ceramics",
+          "comparison": "stated staffing condition",
+          "outcome": "modelled daily tile capacity under both kilns running ten staffed hours",
+          "period": "Cycle 9",
+          "relation": "is",
+          "magnitude": null,
+          "narrower_than": [],
+          "parent_scope": {}
+        },
+        "target": {
+          "population": "Bracken ceramics",
+          "comparator": "stated staffing condition",
+          "outcome": "modelled daily tile capacity under both kilns running ten staffed hours",
+          "horizon": "Cycle 9"
+        },
+        "superseded_by": null,
+        "revision_of": null,
+        "created_by_move": "",
+        "created_round": 0,
+        "critique_round": 0,
+        "review_note": "",
+        "answers_issue": true
+      },
+      {
+        "id": "C3",
+        "text": "The Bracken Cycle 9 forecast puts customer demand at 900 tiles per day.",
+        "issue_id": "Q3",
+        "kind": "substantive",
+        "contrary_ids": [],
+        "proof_standard": null,
+        "credence": null,
+        "origin": "proposer",
+        "rationale": "",
+        "scope": {
+          "population": "Bracken ceramics",
+          "comparison": "",
+          "outcome": "forecast customer tile demand per day",
+          "period": "Cycle 9",
+          "relation": "is",
+          "magnitude": null,
+          "narrower_than": [],
+          "parent_scope": {}
+        },
+        "target": {
+          "population": "Bracken ceramics",
+          "comparator": "",
+          "outcome": "forecast customer tile demand per day",
+          "horizon": "Cycle 9"
+        },
+        "superseded_by": null,
+        "revision_of": null,
+        "created_by_move": "",
+        "created_round": 0,
+        "critique_round": 0,
+        "review_note": "",
+        "answers_issue": true
+      },
+      {
+        "id": "C4",
+        "text": "Both Bracken kilns actually ran ten staffed hours each day throughout Cycle 9.",
+        "issue_id": "Q4",
+        "kind": "substantive",
+        "contrary_ids": [],
+        "proof_standard": null,
+        "credence": null,
+        "origin": "proposer",
+        "rationale": "",
+        "scope": {
+          "population": "Bracken ceramics",
+          "comparison": "ten staffed hours per kiln each day",
+          "outcome": "actual staffed hours for both kilns",
+          "period": "Cycle 9",
+          "relation": "is",
+          "magnitude": null,
+          "narrower_than": [],
+          "parent_scope": {}
+        },
+        "target": {
+          "population": "Bracken ceramics",
+          "comparator": "ten staffed hours per kiln each day",
+          "outcome": "actual staffed hours for both kilns",
+          "horizon": "Cycle 9"
+        },
+        "superseded_by": null,
+        "revision_of": null,
+        "created_by_move": "",
+        "created_round": 0,
+        "critique_round": 0,
+        "review_note": "",
+        "answers_issue": true
+      },
+      {
+        "id": "C5",
+        "text": "The Bracken dispatch register records average completed output of 1,050 tiles per day in Cycle 9.",
+        "issue_id": "Q5",
+        "kind": "substantive",
+        "contrary_ids": [
+          "C6"
+        ],
+        "proof_standard": null,
+        "credence": null,
+        "origin": "proposer",
+        "rationale": "",
+        "scope": {
+          "population": "Bracken ceramics",
+          "comparison": "",
+          "outcome": "recorded completed tiles per day",
+          "period": "Cycle 9",
+          "relation": "is",
+          "magnitude": null,
+          "narrower_than": [],
+          "parent_scope": {}
+        },
+        "target": {
+          "population": "Bracken ceramics",
+          "comparator": "",
+          "outcome": "recorded completed tiles per day",
+          "horizon": "Cycle 9"
+        },
+        "superseded_by": null,
+        "revision_of": null,
+        "created_by_move": "",
+        "created_round": 0,
+        "critique_round": 0,
+        "review_note": "",
+        "answers_issue": true
+      },
+      {
+        "id": "C6",
+        "text": "The Bracken dispatch register records average completed output of at most 1,000 tiles per day in Cycle 9.",
+        "issue_id": "Q5",
+        "kind": "substantive",
+        "contrary_ids": [
+          "C5"
+        ],
+        "proof_standard": null,
+        "credence": null,
+        "origin": "proposer",
+        "rationale": "",
+        "scope": {
+          "population": "Bracken ceramics",
+          "comparison": "",
+          "outcome": "recorded completed tiles per day",
+          "period": "Cycle 9",
+          "relation": "is",
+          "magnitude": null,
+          "narrower_than": [],
+          "parent_scope": {}
+        },
+        "target": {
+          "population": "Bracken ceramics",
+          "comparator": "",
+          "outcome": "recorded completed tiles per day",
+          "horizon": "Cycle 9"
+        },
+        "superseded_by": null,
+        "revision_of": null,
+        "created_by_move": "",
+        "created_round": 0,
+        "critique_round": 0,
+        "review_note": "",
+        "answers_issue": true
+      }
+    ],
+    "evidence": [],
+    "sources": [
+      {
+        "id": "S1",
+        "url": "https://example.invalid/inquiry-battery/capacity",
+        "title": "Bracken Cycle 9: Conditional Kiln Capacity, Demand Forecast, and Dispatch Record",
+        "publisher": "Fictional Bracken ceramics",
+        "date": "2026-11-29",
+        "fetched_at": "2026-11-29T12:00:00Z",
+        "kind": "primary",
+        "derived_from": null,
+        "derived_from_note": "",
+        "competence": "",
+        "incentives": "",
+        "text_path": "sources/S1.txt",
+        "query": "",
+        "read_fully": false
+      }
+    ],
+    "arguments": [],
+    "main_issue_id": "Q1"
+  },
+  "tests": [],
+  "reflections": [],
+  "stop_assessments": [],
+  "conclusion": null,
+  "evaluation": null,
+  "notes": [
+    "Synthetic inquiry packet: all organisations, periods, measurements, and records are fictional.",
+    "The gold labels were drafted by AI and have not been human-reviewed."
+  ],
+  "llm_usage": [],
+  "llm_config": {},
+  "counter_drops": [],
+  "claim_reasons": {},
+  "response_dispositions": {},
+  "discharge_attempts": [],
+  "candidates": [],
+  "recall_done": false,
+  "literature_requests_done": []
+}

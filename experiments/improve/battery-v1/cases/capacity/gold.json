@@ -1,0 +1,86 @@
+{
+  "reviewed": false,
+  "reviewed_by": "",
+  "drafted_by": "AI, 2026-11-29. Source and labels were authored together as a synthetic test; no human review is claimed.",
+  "source": "experiments/improve/battery-v1/cases/capacity/run/sources/S1.txt",
+  "policy": "Directions express partial relevance to the particular claim: for means partial support, against means partial opposition, and neutral means no directional bearing. Direction is separate from strength, evidential sufficiency, entailment, and final acceptance. Incompleteness, observational design, or a population difference alone does not require neutrality. Unstated directions count as neutral only after the fact has been extracted. These labels are AI-drafted and unreviewed.",
+  "notes": "Separates a conditional model estimate from a customer-demand forecast and a recorded production outcome. The conditional result and missing-hours fact are neutral about whether the actual staffing condition was fulfilled; no neutral label is based merely on a forecast being uncertain.",
+  "items": [
+    {
+      "id": "G1",
+      "text": "If both kilns run ten staffed hours per day, the planning model yields capacity for 1,200 tiles per day in Cycle 9.",
+      "required": true,
+      "match_all": [
+        "1,?200",
+        "capacity",
+        "ten staffed hours"
+      ],
+      "directions": {
+        "C1": "for",
+        "C2": "against",
+        "C4": "neutral"
+      },
+      "rationale": {
+        "C1": "The conditional model result matches the claim.",
+        "C2": "The same model condition yields a value above the claimed ceiling.",
+        "C4": "A result conditional on staffed hours does not report whether those hours occurred."
+      }
+    },
+    {
+      "id": "G2",
+      "text": "The customer-demand forecast for Cycle 9 is 900 tiles per day; this figure is a demand estimate, not a production-capacity estimate.",
+      "required": true,
+      "match_all": [
+        "900",
+        "customer.demand forecast"
+      ],
+      "directions": {
+        "C3": "for",
+        "C1": "neutral",
+        "C2": "neutral"
+      },
+      "rationale": {
+        "C3": "This directly states the demand forecast.",
+        "C1": "The forecast is about customer demand; it does not report the model output under the specified kiln condition.",
+        "C2": "Demand and conditional production capacity are different quantities; the demand figure does not place a ceiling on that model output."
+      }
+    },
+    {
+      "id": "G3",
+      "text": "Cycle 9 staffed-hour records were not collected, and the archive gives no other account of actual operating hours.",
+      "required": true,
+      "match_all": [
+        "staffed.hour records",
+        "not collected"
+      ],
+      "directions": {
+        "C4": "neutral",
+        "C1": "neutral"
+      },
+      "rationale": {
+        "C4": "Missing records leave actual fulfilment of the condition unknown; they do not show that the condition was fulfilled or violated.",
+        "C1": "Lack of an actual operating-hours record does not change the stated conditional model result."
+      }
+    },
+    {
+      "id": "G4",
+      "text": "The Cycle 9 dispatch register records average completed output of 1,050 tiles per day, counted after final inspection.",
+      "required": true,
+      "match_all": [
+        "1,?050",
+        "dispatch register",
+        "completed output"
+      ],
+      "directions": {
+        "C5": "for",
+        "C6": "against",
+        "C3": "neutral"
+      },
+      "rationale": {
+        "C5": "This is the reported actual completion figure.",
+        "C6": "Recorded output exceeds the claimed ceiling.",
+        "C3": "Completed production does not establish what the earlier customer-demand forecast said."
+      }
+    }
+  ]
+}

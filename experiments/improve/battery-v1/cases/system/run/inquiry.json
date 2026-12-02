@@ -1,0 +1,310 @@
+{
+  "id": "battery-v1-system",
+  "question": "Does Parcel Relay meet the 99.0% end-to-end completion requirement in both daytime and overnight service?",
+  "created_at": "2026-11-29T12:00:00Z",
+  "phase": "inquiring",
+  "round": 0,
+  "framing": {
+    "restatement": "Does Parcel Relay meet the 99.0% end-to-end completion requirement in both daytime and overnight service?",
+    "question_type": "empirical",
+    "scope_in": [
+      "The fictional populations, outcomes, and test conditions specified in S1."
+    ],
+    "scope_out": [
+      "Untested populations and unstated operating conditions."
+    ],
+    "presuppositions": [],
+    "answerhood": "Separate demonstrated component and daytime performance from the conjunction requiring end-to-end performance in both operating periods.",
+    "standard_override": null
+  },
+  "graph": {
+    "issues": [
+      {
+        "id": "Q1",
+        "text": "Does Parcel Relay meet the 99.0% end-to-end completion requirement in both daytime and overnight service?",
+        "answerhood": "Resolve both operating periods jointly if supported, otherwise state which period remains unestablished.",
+        "question_type": "empirical",
+        "parent_id": null,
+        "depends_on": [],
+        "status": "open",
+        "presuppositions": [],
+        "search_topic": "",
+        "scope": {
+          "population": "The tested Parcel Relay configuration",
+          "comparison": "prespecified 99.0 percent minimum",
+          "outcome": "end-to-end parcel completion with correct destination and final receipt",
+          "period": "daytime and overnight service",
+          "relation": "unknown",
+          "magnitude": null,
+          "narrower_than": [],
+          "parent_scope": {}
+        }
+      }
+    ],
+    "claims": [
+      {
+        "id": "C1",
+        "text": "Parcel Relay meets the 99.0% end-to-end completion requirement in both daytime and overnight service.",
+        "issue_id": "Q1",
+        "kind": "substantive",
+        "contrary_ids": [
+          "C2"
+        ],
+        "proof_standard": null,
+        "credence": null,
+        "origin": "proposer",
+        "rationale": "",
+        "scope": {
+          "population": "The tested Parcel Relay configuration",
+          "comparison": "prespecified 99.0 percent minimum",
+          "outcome": "end-to-end parcel completion with correct destination and final receipt",
+          "period": "daytime and overnight service",
+          "relation": "is",
+          "magnitude": null,
+          "narrower_than": [],
+          "parent_scope": {}
+        },
+        "target": {},
+        "superseded_by": null,
+        "revision_of": null,
+        "created_by_move": "",
+        "created_round": 0,
+        "critique_round": 0,
+        "review_note": "",
+        "answers_issue": true
+      },
+      {
+        "id": "C2",
+        "text": "Parcel Relay falls below the 99.0% end-to-end completion requirement in at least one of daytime or overnight service.",
+        "issue_id": "Q1",
+        "kind": "substantive",
+        "contrary_ids": [
+          "C1"
+        ],
+        "proof_standard": null,
+        "credence": null,
+        "origin": "proposer",
+        "rationale": "",
+        "scope": {
+          "population": "The tested Parcel Relay configuration",
+          "comparison": "prespecified 99.0 percent minimum",
+          "outcome": "end-to-end parcel completion with correct destination and final receipt",
+          "period": "daytime and overnight service",
+          "relation": "differs",
+          "magnitude": null,
+          "narrower_than": [],
+          "parent_scope": {}
+        },
+        "target": {},
+        "superseded_by": null,
+        "revision_of": null,
+        "created_by_move": "",
+        "created_round": 0,
+        "critique_round": 0,
+        "review_note": "",
+        "answers_issue": true
+      },
+      {
+        "id": "C3",
+        "text": "The label-reader subsystem exceeds 99.0% correct decoding in its isolated bench test.",
+        "issue_id": "Q1",
+        "kind": "substantive",
+        "contrary_ids": [
+          "C4"
+        ],
+        "proof_standard": null,
+        "credence": null,
+        "origin": "proposer",
+        "rationale": "",
+        "scope": {
+          "population": "Parcel Relay label-reader subsystem",
+          "comparison": "prespecified 99.0 percent minimum",
+          "outcome": "correct label decoding",
+          "period": "isolated label-reader bench trial",
+          "relation": "is",
+          "magnitude": null,
+          "narrower_than": [],
+          "parent_scope": {}
+        },
+        "target": {},
+        "superseded_by": null,
+        "revision_of": null,
+        "created_by_move": "",
+        "created_round": 0,
+        "critique_round": 0,
+        "review_note": "",
+        "answers_issue": false
+      },
+      {
+        "id": "C4",
+        "text": "The label-reader subsystem falls below 99.0% correct decoding in its isolated bench test.",
+        "issue_id": "Q1",
+        "kind": "substantive",
+        "contrary_ids": [
+          "C3"
+        ],
+        "proof_standard": null,
+        "credence": null,
+        "origin": "proposer",
+        "rationale": "",
+        "scope": {
+          "population": "Parcel Relay label-reader subsystem",
+          "comparison": "prespecified 99.0 percent minimum",
+          "outcome": "correct label decoding",
+          "period": "isolated label-reader bench trial",
+          "relation": "differs",
+          "magnitude": null,
+          "narrower_than": [],
+          "parent_scope": {}
+        },
+        "target": {},
+        "superseded_by": null,
+        "revision_of": null,
+        "created_by_move": "",
+        "created_round": 0,
+        "critique_round": 0,
+        "review_note": "",
+        "answers_issue": false
+      },
+      {
+        "id": "C5",
+        "text": "Parcel Relay exceeds 99.0% end-to-end completion in the integrated daytime test.",
+        "issue_id": "Q1",
+        "kind": "substantive",
+        "contrary_ids": [
+          "C6"
+        ],
+        "proof_standard": null,
+        "credence": null,
+        "origin": "proposer",
+        "rationale": "",
+        "scope": {
+          "population": "The tested Parcel Relay configuration",
+          "comparison": "prespecified 99.0 percent minimum",
+          "outcome": "end-to-end parcel completion with correct destination and final receipt",
+          "period": "daytime service",
+          "relation": "is",
+          "magnitude": null,
+          "narrower_than": [
+            "period"
+          ],
+          "parent_scope": {
+            "period": "daytime and overnight service"
+          }
+        },
+        "target": {},
+        "superseded_by": null,
+        "revision_of": null,
+        "created_by_move": "",
+        "created_round": 0,
+        "critique_round": 0,
+        "review_note": "",
+        "answers_issue": false
+      },
+      {
+        "id": "C6",
+        "text": "Parcel Relay falls below 99.0% end-to-end completion in the integrated daytime test.",
+        "issue_id": "Q1",
+        "kind": "substantive",
+        "contrary_ids": [
+          "C5"
+        ],
+        "proof_standard": null,
+        "credence": null,
+        "origin": "proposer",
+        "rationale": "",
+        "scope": {
+          "population": "The tested Parcel Relay configuration",
+          "comparison": "prespecified 99.0 percent minimum",
+          "outcome": "end-to-end parcel completion with correct destination and final receipt",
+          "period": "daytime service",
+          "relation": "differs",
+          "magnitude": null,
+          "narrower_than": [
+            "period"
+          ],
+          "parent_scope": {
+            "period": "daytime and overnight service"
+          }
+        },
+        "target": {},
+        "superseded_by": null,
+        "revision_of": null,
+        "created_by_move": "",
+        "created_round": 0,
+        "critique_round": 0,
+        "review_note": "",
+        "answers_issue": false
+      },
+      {
+        "id": "C7",
+        "text": "Parcel Relay exceeds 99.0% end-to-end completion in overnight service.",
+        "issue_id": "Q1",
+        "kind": "substantive",
+        "contrary_ids": [],
+        "proof_standard": null,
+        "credence": null,
+        "origin": "proposer",
+        "rationale": "",
+        "scope": {
+          "population": "The tested Parcel Relay configuration",
+          "comparison": "prespecified 99.0 percent minimum",
+          "outcome": "end-to-end parcel completion with correct destination and final receipt",
+          "period": "overnight service",
+          "relation": "is",
+          "magnitude": null,
+          "narrower_than": [
+            "period"
+          ],
+          "parent_scope": {
+            "period": "daytime and overnight service"
+          }
+        },
+        "target": {},
+        "superseded_by": null,
+        "revision_of": null,
+        "created_by_move": "",
+        "created_round": 0,
+        "critique_round": 0,
+        "review_note": "",
+        "answers_issue": false
+      }
+    ],
+    "evidence": [],
+    "sources": [
+      {
+        "id": "S1",
+        "url": "https://example.invalid/battery-v1/system",
+        "title": "Parcel Relay: Component Tests and Integrated Service Coverage",
+        "publisher": "Merevale Logistics Test Group (fictional)",
+        "date": "2026-11-29",
+        "fetched_at": "2026-11-29T12:00:00Z",
+        "kind": "primary",
+        "derived_from": null,
+        "derived_from_note": "",
+        "competence": "",
+        "incentives": "",
+        "text_path": "sources/S1.txt",
+        "query": "",
+        "read_fully": false
+      }
+    ],
+    "arguments": [],
+    "main_issue_id": "Q1"
+  },
+  "tests": [],
+  "reflections": [],
+  "stop_assessments": [],
+  "conclusion": null,
+  "evaluation": null,
+  "notes": [],
+  "llm_usage": [],
+  "llm_config": {},
+  "counter_drops": [],
+  "claim_reasons": {},
+  "response_dispositions": {},
+  "discharge_attempts": [],
+  "candidates": [],
+  "recall_done": false,
+  "literature_requests_done": []
+}

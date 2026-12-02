@@ -59,6 +59,11 @@ runs the question set by split and writes a metrics table to
 Models come from `INQUIRY_PROPOSER_MODEL` and `INQUIRY_CRITIC_MODEL`; the
 critic should be a different model from the proposer.
 
+Self-improvement: `python -m inquiry.improve` proposes edits to one move's
+skill text and keeps an edit only when it scores higher against gold labels
+than replay spread can explain. It writes only under its own run directory.
+See `IMPROVE.md`.
+
 ## Worked example without models
 
 ```bash
@@ -104,6 +109,7 @@ inquiry/skills/     one SKILL.md per model-backed move: frame, hypothesize, plan
                     appraise, compute, argue, critique, respond, conclude
 inquiry/tools/      search (Serper + fake), fetch (httpx/trafilatura/pypdf + fake),
                     compute (restricted arithmetic evaluator)
+inquiry/improve/    the improvement loop: fitness, guards, tasks, archive, CLI
 inquiry/moves.py    views, output contracts and apply steps for every move
 inquiry/live.py     the cycle, gather, human review, report, CLI
 inquiry/state.py    Inquiry wrapper (framing, planned tests, reflections, conclusion)

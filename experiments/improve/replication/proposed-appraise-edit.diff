@@ -1,0 +1,11 @@
+--- a/inquiry/skills/appraise.md
++++ b/inquiry/skills/appraise.md
+@@ -45,7 +45,7 @@
+    `negative` for a source that looked and found nothing, `missing` when
+    something that should exist does not.
+ 6. Set `bears_on`: for each claim id the item bears on, `for`, `against` or
+-   `neutral`. This is a hint for the argue move, not an argument.
++   `neutral`. This is a hint for the argue move, not an argument. Mark `for` or `against` only when the item discriminates that claim from its rivals. A body's verdict, recommendation or 'no net benefit' conclusion opposes a claimed benefit, but it is `neutral` toward a claim of exactly zero effect and toward a claim of the opposite (harmful) effect, because it does not choose between them. Do not read 'not beneficial' as support for 'no effect' or as opposition to 'harm'.
+ 
+ ## Output
+ 

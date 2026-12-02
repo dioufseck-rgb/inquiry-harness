@@ -1,0 +1,68 @@
+{
+  "reviewed": false,
+  "reviewed_by": "",
+  "drafted_by": "AI-drafted by ChatGPT, 2026-11-29; synthetic source and labels, pending human review.",
+  "scenario_family": "parcel-relay-component-and-system-reliability",
+  "source": "experiments/improve/battery-v1/cases/system/run/sources/S1.txt",
+  "policy": "Directions encode partial evidential relevance, not entailment or final acceptance. Use for or against when a fact supports or opposes the particular claim, including a relevant component of a compound claim. Observational design or partial scope does not automatically make a relevant result neutral. Use neutral for unrelated outcomes, missing premises, and evidence that does not discriminate between the stated alternatives. A positive equivalence result within a practical margin does not establish an exactly zero effect. A list of directions accepts each listed stance as defensible. An omitted stance on an extracted fact counts as neutral.",
+  "items": [
+    {
+      "id": "G1",
+      "text": "On an isolated label-reader bench, 9,995 of 10,000 labels were decoded correctly (99.95%); this test bypassed transport, handoff, and final-receipt processing.",
+      "required": true,
+      "match_all": [
+        "9[,\\s]?995",
+        "99\\.95"
+      ],
+      "directions": {
+        "C3": "for",
+        "C4": "against",
+        "C1": "for"
+      }
+    },
+    {
+      "id": "G2",
+      "text": "In the integrated daytime trial, 9,990 of 10,000 parcels reached the correct destination and produced a final receipt (99.90% completion; 95% CI 99.82% to 99.95%).",
+      "required": true,
+      "match_all": [
+        "9[,\\s]?990",
+        "99\\.9(?:0)?",
+        "daytime"
+      ],
+      "directions": {
+        "C5": "for",
+        "C6": "against",
+        "C1": "for"
+      }
+    },
+    {
+      "id": "G3",
+      "text": "An overnight radio-only bench delivered 2,999 of 3,000 status packets (99.97%); it bypassed label reading, parcel handoff, and the final-receipt queue.",
+      "required": true,
+      "match_all": [
+        "2[,\\s]?999",
+        "3[,\\s]?000",
+        "99\\.97"
+      ],
+      "directions": {
+        "C1": "for",
+        "C7": "for",
+        "C3": "neutral"
+      }
+    },
+    {
+      "id": "G4",
+      "text": "No integrated overnight trial was run: there are zero overnight records covering both parcel handoff and final receipt, and no assumed independence of subsystems.",
+      "required": true,
+      "match_all": [
+        "integrated overnight",
+        "zero overnight"
+      ],
+      "directions": {
+        "C1": "neutral",
+        "C2": "neutral",
+        "C7": "neutral"
+      }
+    }
+  ]
+}

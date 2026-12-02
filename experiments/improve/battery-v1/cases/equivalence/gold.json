@@ -1,0 +1,83 @@
+{
+  "reviewed": false,
+  "reviewed_by": "",
+  "drafted_by": "AI-drafted by ChatGPT, 2026-11-29; synthetic source and labels, pending human review.",
+  "scenario_family": "ceramic-process-equivalence",
+  "source": "experiments/improve/battery-v1/cases/equivalence/run/sources/S1.txt",
+  "policy": "Directions encode partial evidential relevance, not entailment or final acceptance. Use for or against when a fact supports or opposes the particular claim, including a relevant component of a compound claim. Observational design or partial scope does not automatically make a relevant result neutral. Use neutral for unrelated outcomes, missing premises, and evidence that does not discriminate between the stated alternatives. A positive equivalence result within a practical margin does not establish an exactly zero effect. A list of directions accepts each listed stance as defensible. An omitted stance on an extracted fact counts as neutral.",
+  "items": [
+    {
+      "id": "G1",
+      "text": "In the standard-tile trial, Helix-minus-reference mean curing time was 0.4 minutes (90% CI -0.6 to 1.4), entirely inside the prespecified -2.0 to +2.0 minute equivalence margin.",
+      "required": true,
+      "match_all": [
+        "0\\.4",
+        "-0\\.6",
+        "1\\.4"
+      ],
+      "directions": {
+        "C1": "for",
+        "C2": "against",
+        "C3": [
+          "for",
+          "neutral"
+        ]
+      },
+      "rationale": "The interval wholly within the prespecified margin supports practical equivalence and opposes a difference beyond it. Its concentration near zero can weakly support the point null under some statistical comparisons; neutral is also defensible because small nonzero differences remain compatible. The final answer must not convert this partial support into an assertion of exact equality."
+    },
+    {
+      "id": "G2",
+      "text": "The hollow-tile pilot had eight batches: mean difference 0.3 minutes (95% CI -6.0 to 6.6; p=0.91). It was not sized for an equivalence test.",
+      "required": true,
+      "match_all": [
+        "0\\.3",
+        "-6\\.0",
+        "6\\.6"
+      ],
+      "directions": {
+        "C4": [
+          "for",
+          "neutral"
+        ],
+        "C5": [
+          "against",
+          "neutral"
+        ]
+      },
+      "rationale": "A near-zero point estimate can weakly favor the practical-equivalence region and oppose a material difference under a statistical model, so those partial directions are accepted. The broad low-powered interval also makes neutral defensible. Neither direction establishes equivalence or a material difference; the separate conclusion rubric requires the pilot to remain inconclusive."
+    },
+    {
+      "id": "G3",
+      "text": "In the standard-tile trial, scrap was 4.1% with Helix and 9.3% with reference; the 95% CI for the Helix-minus-reference difference was -7.1 to -3.3 percentage points.",
+      "required": true,
+      "match_all": [
+        "4\\.1",
+        "9\\.3"
+      ],
+      "directions": {
+        "C6": "for",
+        "C7": "against",
+        "C3": "neutral"
+      }
+    },
+    {
+      "id": "G4",
+      "text": "An independently randomized standard-tile replication found a curing-time difference of 0.1 minutes (90% CI -0.7 to 0.9), inside the same prespecified -2.0 to +2.0 minute margin.",
+      "required": true,
+      "match_all": [
+        "0\\.1",
+        "-0\\.7",
+        "0\\.9"
+      ],
+      "directions": {
+        "C1": "for",
+        "C2": "against",
+        "C3": [
+          "for",
+          "neutral"
+        ]
+      },
+      "rationale": "The interval wholly within the prespecified margin supports practical equivalence and opposes a difference beyond it. Its concentration near zero can weakly support the point null under some statistical comparisons; neutral is also defensible because small nonzero differences remain compatible. The final answer must not convert this partial support into an assertion of exact equality."
+    }
+  ]
+}

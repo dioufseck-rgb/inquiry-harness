@@ -1,0 +1,18 @@
+{
+  "id": "battery-v1-system",
+  "move": "appraise",
+  "scorer": "appraise_directions",
+  "split": "measure",
+  "run": "experiments/improve/battery-v1/cases/system/run",
+  "source": "S1",
+  "gold": "experiments/improve/battery-v1/cases/system/gold.json",
+  "banned_terms": [
+    "Parcel Relay",
+    "label.reader",
+    "parcel*",
+    "radio.only",
+    "receipt.queue",
+    "Merevale"
+  ],
+  "notes": "Synthetic MEASURE case. Scenario family: parcel relay component and system reliability. One main issue; all narrower findings are component claims. Component successes have partial positive bearing on system success but cannot establish untested overnight integration. Reserved for reporting, not proposal or selection. conclusion_gold.json is post-run assessment only and must never enter model inputs. Gold is AI-drafted and unreviewed."
+}

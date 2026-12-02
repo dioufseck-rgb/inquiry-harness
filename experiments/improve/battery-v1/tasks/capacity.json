@@ -1,0 +1,18 @@
+{
+  "id": "battery-v1-capacity",
+  "move": "appraise",
+  "scorer": "appraise_directions",
+  "split": "tune",
+  "run": "experiments/improve/battery-v1/cases/capacity/run",
+  "source": "S1",
+  "gold": "experiments/improve/battery-v1/cases/capacity/gold.json",
+  "banned_terms": [
+    "bracken",
+    "kiln",
+    "ceramics",
+    "tile",
+    "staffed-hour"
+  ],
+  "unstated_neutral": true,
+  "notes": "Separates a conditional model estimate from a customer-demand forecast and a recorded production outcome. The conditional result and missing-hours fact are neutral about whether the actual staffing condition was fulfilled; no neutral label is based merely on a forecast being uncertain. All material is fictional; gold labels are AI-drafted and unreviewed. Facts are individually quotable; split_ok is intentionally omitted."
+}

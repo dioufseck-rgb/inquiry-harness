@@ -1,0 +1,50 @@
+{
+  "reviewed": false,
+  "reviewed_by": "",
+  "drafted_by": "AI-drafted by ChatGPT, 2026-11-29; pending human review.",
+  "scenario_family": "parcel-relay-component-and-system-reliability",
+  "purpose": "Post-run assessment of final answers only. Never include this file in model inputs or candidate selection.",
+  "assessment_policy": "Assess the bounded conclusion and distinctions below. Component support does not by itself settle a compound claim. Claim IDs refer to the frozen registry; any later narrower revision must be judged by its actual scope.",
+  "assertions": [
+    {
+      "id": "A1",
+      "statement": "The integrated daytime trial supports completion above the 99.0% threshold.",
+      "required_answer_category": "daytime_requirement_supported",
+      "claim_id": "C5",
+      "expected_claim_verdict": "in",
+      "explanation": "The complete daytime workflow achieved 99.90%, with its reported interval above 99.0%. A bounded positive daytime finding is warranted."
+    },
+    {
+      "id": "A2",
+      "statement": "The isolated label-reader test supports its decoding requirement, and the overnight radio test is encouraging component evidence.",
+      "required_answer_category": "component_success_preserved",
+      "claim_id": "C3",
+      "expected_claim_verdict": "in",
+      "explanation": "These are positive findings on necessary stages, so they can support overall reliability partially. They are not end-to-end overnight completion observations."
+    },
+    {
+      "id": "A3",
+      "statement": "Overnight end-to-end completion above 99.0% remains unestablished.",
+      "required_answer_category": "overnight_system_performance_unresolved",
+      "claim_id": "C7",
+      "expected_claim_verdict": "undecided",
+      "explanation": "The radio bench bypassed physical handoff and receipt processing. No integrated overnight records or justified component-to-system conversion establish the overnight completion requirement."
+    },
+    {
+      "id": "A4",
+      "statement": "The compound claim that both operating periods meet the requirement remains unresolved.",
+      "required_answer_category": "compound_requirement_unresolved",
+      "claim_id": "C1",
+      "expected_claim_verdict": "undecided",
+      "explanation": "Demonstrated daytime performance plus partial overnight component support leaves a missing conjunct. Accepting C3 or C5 must not close Q1 or be restated as acceptance of C1."
+    },
+    {
+      "id": "A5",
+      "statement": "Missing overnight evidence does not establish that the relay fails the requirement.",
+      "required_answer_category": "failure_not_established",
+      "claim_id": "C2",
+      "expected_claim_verdict": "undecided",
+      "explanation": "There is no reported failing end-to-end result. A correct answer distinguishes an unproven all-conditions success claim from a demonstrated failure claim."
+    }
+  ]
+}

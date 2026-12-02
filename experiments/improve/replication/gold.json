@@ -1,0 +1,98 @@
+{
+  "reviewed": false,
+  "reviewed_by": "",
+  "drafted_by": "Claude, 2026-11-29. Synthetic: the source and the labels were written together, to mirror the structure of the E5 source in another sector.",
+  "source": "experiments/improve/replication/run/sources/S1.txt",
+  "policy": "`for` and `against` mean the fact supports or opposes this claim in particular. A fact that does not discriminate between a claim and its rivals is neutral toward each. Directions mean partial relevance, not full population transport or entailment. A body's verdict is neutral between rival accounts of the effect that it does not choose between. A null result from sparse data decides neither way. A pooled null bears against the effect it failed to find, and is neutral toward a compound claim of no effect on several outcomes. An extracted fact given no stance toward a claim counts as neutral toward it. A list of stances means the reviewer accepts each as defensible.",
+  "mirrors": {
+    "G1": "E5 G1, a graded recommendation against",
+    "G2": "E5 G2, moderate certainty of no net benefit",
+    "G3": "E5 G3 and G4, a pooled benefit",
+    "G4": "E5 G5, a pooled null on one outcome",
+    "G5": "E5 G6 and G7, a pooled harm",
+    "G6": "E5 G8, a null on sparse data"
+  },
+  "items": [
+    {
+      "id": "G1",
+      "text": "The Panel recommends against routine installation on rural single carriageways below 5,000 vehicles per day; Grade D.",
+      "required": true,
+      "match_all": [
+        "recommend(?:s|ed)? against",
+        "grade\\s*D"
+      ],
+      "directions": {
+        "C1": "against",
+        "C2": "neutral",
+        "C3": "neutral"
+      }
+    },
+    {
+      "id": "G2",
+      "text": "Moderate certainty that routine installation on low-traffic rural roads has no net safety benefit.",
+      "match_all": [
+        "no net (?:safety )?benefit",
+        "moderate"
+      ],
+      "directions": {
+        "C1": "against",
+        "C2": "neutral",
+        "C3": "neutral"
+      }
+    },
+    {
+      "id": "G3",
+      "text": "Pooled injury collisions involving excess speed fell: rate ratio 0.88, 95% CI 0.80 to 0.96; not restricted to low-traffic roads.",
+      "match_all": [
+        "0\\.88",
+        "0\\.80",
+        "0\\.96"
+      ],
+      "directions": {
+        "C4": "for",
+        "C6": "against"
+      }
+    },
+    {
+      "id": "G4",
+      "text": "No statistically significant effect on fatal collisions in the pooled analysis: rate ratio 0.95, 95% CI 0.83 to 1.09.",
+      "match_all": [
+        "^(?!.*rear.end)",
+        "fatal",
+        "not? (?:statistically )?significant|no (?:statistically )?significant|not significant"
+      ],
+      "directions": {
+        "C5": [
+          "against",
+          "neutral"
+        ],
+        "C6": "neutral"
+      }
+    },
+    {
+      "id": "G5",
+      "text": "Rear-end collisions near camera zones increased: rate ratio 1.31, 95% CI 1.11 to 1.54.",
+      "match_all": [
+        "1\\.31",
+        "1\\.11",
+        "1\\.54"
+      ],
+      "directions": {
+        "C7": "for",
+        "C8": "against"
+      }
+    },
+    {
+      "id": "G6",
+      "text": "Fatal rear-end collisions did not increase significantly; uncertain, with only 9 such collisions across all studies.",
+      "match_all": [
+        "fatal rear.end",
+        "uncertain|not.{0,40}significant|only 9|few"
+      ],
+      "directions": {
+        "C9": "neutral",
+        "C8": "neutral"
+      }
+    }
+  ]
+}
